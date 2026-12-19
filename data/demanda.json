@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19T03:43:16.619Z",
+  "updatedAt": "2026-12-19T03:51:48.352Z",
   "v2": {
     ".hack|macha": {
       "p": 2,
@@ -680,11 +680,3053 @@
       "t": 46,
       "q": 1797556181810
     },
+    "batman (nolan trilogy)|alfred": {
+      "p": 8,
+      "o": 108,
+      "t": 112,
+      "q": 1797651812150
+    },
+    "batman (nolan trilogy)|anna ramirez": {
+      "p": 2,
+      "o": 108,
+      "t": 114,
+      "q": 1797651813578
+    },
+    "batman (nolan trilogy)|bane": {
+      "p": 8,
+      "o": 108,
+      "t": 126,
+      "q": 1797651814481
+    },
+    "batman (nolan trilogy)|batman": {
+      "p": 25,
+      "o": 108,
+      "t": 132,
+      "q": 1797651819278
+    },
+    "batman (nolan trilogy)|bruce wayne": {
+      "p": 23,
+      "o": 108,
+      "t": 127,
+      "q": 1797651820677
+    },
+    "batman (nolan trilogy)|carmine falcone": {
+      "p": 2,
+      "o": 108,
+      "t": 131,
+      "q": 1797651820677
+    },
+    "batman (nolan trilogy)|cat woman": {
+      "p": 12,
+      "o": 108,
+      "t": 124,
+      "q": 1797651821193
+    },
+    "batman (nolan trilogy)|chechen": {
+      "p": 2,
+      "o": 108,
+      "t": 106,
+      "q": 1797651821193
+    },
+    "batman (nolan trilogy)|dr. jonathan crane": {
+      "p": 8,
+      "o": 108,
+      "t": 138,
+      "q": 1797651824100
+    },
+    "batman (nolan trilogy)|gillian loeb": {
+      "p": 2,
+      "o": 108,
+      "t": 112,
+      "q": 1797651827114
+    },
+    "batman (nolan trilogy)|harvey dent": {
+      "p": 7,
+      "o": 108,
+      "t": 109,
+      "q": 1797651827551
+    },
+    "batman (nolan trilogy)|jim gordon": {
+      "p": 5,
+      "o": 108,
+      "t": 113,
+      "q": 1797651828580
+    },
+    "batman (nolan trilogy)|john blake": {
+      "p": 3,
+      "o": 108,
+      "t": 105,
+      "q": 1797651828580
+    },
+    "batman (nolan trilogy)|joker": {
+      "p": 43,
+      "o": 108,
+      "t": 127,
+      "q": 1797651830570
+    },
+    "batman (nolan trilogy)|lau": {
+      "p": 2,
+      "o": 108,
+      "t": 113,
+      "q": 1797651831785
+    },
+    "batman (nolan trilogy)|lucius fox": {
+      "p": 4,
+      "o": 108,
+      "t": 104,
+      "q": 1797651831785
+    },
+    "batman (nolan trilogy)|martha wayne": {
+      "p": 2,
+      "o": 108,
+      "t": 101,
+      "q": 1797651831785
+    },
+    "batman (nolan trilogy)|mayor garcia": {
+      "p": 2,
+      "o": 108,
+      "t": 98,
+      "q": 1797651833373
+    },
+    "batman (nolan trilogy)|miranda tate": {
+      "p": 2,
+      "o": 108,
+      "t": 111,
+      "q": 1797651833373
+    },
+    "batman (nolan trilogy)|peter foley": {
+      "p": 2,
+      "o": 108,
+      "t": 118,
+      "q": 1797651834531
+    },
+    "batman (nolan trilogy)|ra's al ghul": {
+      "p": 2,
+      "o": 108,
+      "t": 102,
+      "q": 1797651836503
+    },
+    "batman (nolan trilogy)|rachel dawes": {
+      "p": 2,
+      "o": 108,
+      "t": 122,
+      "q": 1797651836849
+    },
+    "batman (nolan trilogy)|salvatore maroni": {
+      "p": 2,
+      "o": 108,
+      "t": 114,
+      "q": 1797651837485
+    },
+    "batman (nolan trilogy)|scarecrow": {
+      "p": 8,
+      "o": 108,
+      "t": 98,
+      "q": 1797651838124
+    },
+    "batman (nolan trilogy)|selina kyle": {
+      "p": 5,
+      "o": 108,
+      "t": 122,
+      "q": 1797651838124
+    },
+    "batman (nolan trilogy)|thomas wayne": {
+      "p": 2,
+      "o": 108,
+      "t": 98,
+      "q": 1797651842689
+    },
+    "batman (nolan trilogy)|two face": {
+      "p": 11,
+      "o": 108,
+      "t": 113,
+      "q": 1797651842689
+    },
+    "batman|aaron cash": {
+      "p": 1,
+      "o": 154,
+      "t": 101,
+      "q": 1797651812149
+    },
+    "batman|aaron cobblepot": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651812150
+    },
+    "batman|acatzin": {
+      "p": 0,
+      "o": 154,
+      "t": 101,
+      "q": 1797651812150
+    },
+    "batman|ace morgan": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651812150
+    },
+    "batman|ace ranger": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651812150
+    },
+    "batman|ace the bat-hound": {
+      "p": 5,
+      "o": 154,
+      "t": 92,
+      "q": 1797651812150
+    },
+    "batman|achilles milo": {
+      "p": 1,
+      "o": 154,
+      "t": 96,
+      "q": 1797651812150
+    },
+    "batman|addison cobblepot": {
+      "p": 0,
+      "o": 154,
+      "t": 107,
+      "q": 1797651812150
+    },
+    "batman|aiden cobblepot": {
+      "p": 0,
+      "o": 154,
+      "t": 112,
+      "q": 1797651812150
+    },
+    "batman|air wave (larry jordan)": {
+      "p": 0,
+      "o": 154,
+      "t": 114,
+      "q": 1797651812150
+    },
+    "batman|albert king": {
+      "p": 0,
+      "o": 154,
+      "t": 104,
+      "q": 1797651812150
+    },
+    "batman|alberto falcone": {
+      "p": 1,
+      "o": 154,
+      "t": 105,
+      "q": 1797651812150
+    },
+    "batman|alexander knox": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651812150
+    },
+    "batman|alfred pennyworth": {
+      "p": 15,
+      "o": 154,
+      "t": 100,
+      "q": 1797651812150
+    },
+    "batman|alfred the cat": {
+      "p": 11,
+      "o": 154,
+      "t": 85,
+      "q": 1797651812150
+    },
+    "batman|alice (beth kane)": {
+      "p": 2,
+      "o": 154,
+      "t": 85,
+      "q": 1797651812150
+    },
+    "batman|alice pleasance": {
+      "p": 1,
+      "o": 154,
+      "t": 91,
+      "q": 1797651812150
+    },
+    "batman|alloy": {
+      "p": 0,
+      "o": 154,
+      "t": 89,
+      "q": 1797651812150
+    },
+    "batman|alysia yeoh": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651812150
+    },
+    "batman|amadeus arkham": {
+      "p": 2,
+      "o": 154,
+      "t": 90,
+      "q": 1797651812150
+    },
+    "batman|amanda waller": {
+      "p": 3,
+      "o": 154,
+      "t": 93,
+      "q": 1797651812150
+    },
+    "batman|ambush bug (irwin schwab)": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651812150
+    },
+    "batman|amygdala (aaron helzinger)": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651813577
+    },
+    "batman|anarky (lonnie machin)": {
+      "p": 0,
+      "o": 154,
+      "t": 116,
+      "q": 1797651813578
+    },
+    "batman|angel rojas": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651813578
+    },
+    "batman|animal-vegetable-mineral man (sven larson)": {
+      "p": 1,
+      "o": 154,
+      "t": 110,
+      "q": 1797651813578
+    },
+    "batman|annika zeller": {
+      "p": 0,
+      "o": 154,
+      "t": 90,
+      "q": 1797651813578
+    },
+    "batman|apache chief": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651813904
+    },
+    "batman|aquagirl (marina)": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651813904
+    },
+    "batman|argus": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651813904
+    },
+    "batman|arkady duvall": {
+      "p": 0,
+      "o": 154,
+      "t": 116,
+      "q": 1797651813904
+    },
+    "batman|arkham knight (astrid arkham)": {
+      "p": 1,
+      "o": 154,
+      "t": 94,
+      "q": 1797651813904
+    },
+    "batman|armand krol": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651813904
+    },
+    "batman|arnold flass": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651814195
+    },
+    "batman|arthur pendragon": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651814195
+    },
+    "batman|aunt harriet": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651814195
+    },
+    "batman|azrael (jean-paul valley)": {
+      "p": 4,
+      "o": 154,
+      "t": 89,
+      "q": 1797651814195
+    },
+    "batman|azrael (michael lane)": {
+      "p": 0,
+      "o": 154,
+      "t": 83,
+      "q": 1797651814195
+    },
+    "batman|baby-doll (mary dahl)": {
+      "p": 1,
+      "o": 154,
+      "t": 102,
+      "q": 1797651814195
+    },
+    "batman|babyface (alfonso face)": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651814481
+    },
+    "batman|bane": {
+      "p": 14,
+      "o": 154,
+      "t": 84,
+      "q": 1797651814481
+    },
+    "batman|barbara kean": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651814481
+    },
+    "batman|bat-ape (mogo)": {
+      "p": 3,
+      "o": 154,
+      "t": 104,
+      "q": 1797651814481
+    },
+    "batman|bat-cow": {
+      "p": 7,
+      "o": 154,
+      "t": 95,
+      "q": 1797651814481
+    },
+    "batman|bat-man (wang baixi)": {
+      "p": 5,
+      "o": 154,
+      "t": 93,
+      "q": 1797651819278
+    },
+    "batman|bat-mite": {
+      "p": 4,
+      "o": 154,
+      "t": 93,
+      "q": 1797651819278
+    },
+    "batman|batcomputer": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651819278
+    },
+    "batman|batgirl (barbara gordon)": {
+      "p": 20,
+      "o": 154,
+      "t": 106,
+      "q": 1797651819278
+    },
+    "batman|batgirl (cassandra cain)": {
+      "p": 28,
+      "o": 154,
+      "t": 95,
+      "q": 1797651819278
+    },
+    "batman|batman (bruce wayne)": {
+      "p": 83,
+      "o": 154,
+      "t": 116,
+      "q": 1797651819278
+    },
+    "batman|batman (earth-30)": {
+      "p": 4,
+      "o": 154,
+      "t": 122,
+      "q": 1797651819278
+    },
+    "batman|batman (kirk langstrom)": {
+      "p": 5,
+      "o": 154,
+      "t": 99,
+      "q": 1797651819278
+    },
+    "batman|batman (one million)": {
+      "p": 7,
+      "o": 154,
+      "t": 106,
+      "q": 1797651819278
+    },
+    "batman|batman (sir william)": {
+      "p": 5,
+      "o": 154,
+      "t": 103,
+      "q": 1797651819278
+    },
+    "batman|batman (terry mcginnis)": {
+      "p": 21,
+      "o": 154,
+      "t": 96,
+      "q": 1797651819278
+    },
+    "batman|batman (thomas wayne)": {
+      "p": 11,
+      "o": 154,
+      "t": 123,
+      "q": 1797651819278
+    },
+    "batman|batman (timothy fox)": {
+      "p": 8,
+      "o": 154,
+      "t": 110,
+      "q": 1797651819278
+    },
+    "batman|batman (wayne williams)": {
+      "p": 5,
+      "o": 154,
+      "t": 101,
+      "q": 1797651819278
+    },
+    "batman|batman (yohualli coatl)": {
+      "p": 5,
+      "o": 154,
+      "t": 91,
+      "q": 1797651819278
+    },
+    "batman|batman below": {
+      "p": 4,
+      "o": 154,
+      "t": 103,
+      "q": 1797651819278
+    },
+    "batman|batman ii (thomas wayne)": {
+      "p": 8,
+      "o": 154,
+      "t": 94,
+      "q": 1797651819278
+    },
+    "batman|batman of japan (jiro osamu)": {
+      "p": 6,
+      "o": 154,
+      "t": 110,
+      "q": 1797651819278
+    },
+    "batman|batman of zur-en-arrh (tlano)": {
+      "p": 7,
+      "o": 154,
+      "t": 111,
+      "q": 1797651819278
+    },
+    "batman|batwing": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651819279
+    },
+    "batman|batwoman (elainna grayson)": {
+      "p": 4,
+      "o": 154,
+      "t": 114,
+      "q": 1797651819279
+    },
+    "batman|batwoman (helena alfreda wayne)": {
+      "p": 2,
+      "o": 154,
+      "t": 110,
+      "q": 1797651819279
+    },
+    "batman|batwoman (kate kane)": {
+      "p": 11,
+      "o": 154,
+      "t": 114,
+      "q": 1797651819279
+    },
+    "batman|batwoman (kathy webb)": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651819279
+    },
+    "batman|batwoman (ryan wilder)": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651819279
+    },
+    "batman|bea bennett": {
+      "p": 0,
+      "o": 154,
+      "t": 89,
+      "q": 1797651819279
+    },
+    "batman|bernard dowd": {
+      "p": 1,
+      "o": 154,
+      "t": 86,
+      "q": 1797651819901
+    },
+    "batman|bethanie ravencroft": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651819901
+    },
+    "batman|bibi": {
+      "p": 1,
+      "o": 154,
+      "t": 98,
+      "q": 1797651819901
+    },
+    "batman|big barda (barda free)": {
+      "p": 1,
+      "o": 154,
+      "t": 95,
+      "q": 1797651819901
+    },
+    "batman|bill kenzie": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651819901
+    },
+    "batman|bill wilson": {
+      "p": 0,
+      "o": 154,
+      "t": 107,
+      "q": 1797651819901
+    },
+    "batman|bird (angel vallelungua)": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651819901
+    },
+    "batman|bizarro batman": {
+      "p": 5,
+      "o": 154,
+      "t": 100,
+      "q": 1797651819901
+    },
+    "batman|black canary (dinah lance)": {
+      "p": 5,
+      "o": 154,
+      "t": 76,
+      "q": 1797651819902
+    },
+    "batman|black hand (william hand)": {
+      "p": 0,
+      "o": 154,
+      "t": 90,
+      "q": 1797651819902
+    },
+    "batman|black manta (david hyde)": {
+      "p": 1,
+      "o": 154,
+      "t": 92,
+      "q": 1797651819902
+    },
+    "batman|black mask (roman sionis)": {
+      "p": 1,
+      "o": 154,
+      "t": 89,
+      "q": 1797651819902
+    },
+    "batman|black orchid (alba garcia)": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651819902
+    },
+    "batman|black spider (eric needham)": {
+      "p": 2,
+      "o": 154,
+      "t": 105,
+      "q": 1797651819902
+    },
+    "batman|black vulcan": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651819902
+    },
+    "batman|black widow": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651819902
+    },
+    "batman|blackfire (komand'r)": {
+      "p": 0,
+      "o": 154,
+      "t": 103,
+      "q": 1797651819902
+    },
+    "batman|blair wong": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651819902
+    },
+    "batman|blight (derek powers)": {
+      "p": 1,
+      "o": 154,
+      "t": 101,
+      "q": 1797651820677
+    },
+    "batman|blockbuster (mark desmond)": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651820677
+    },
+    "batman|blockbuster (roland desmond)": {
+      "p": 0,
+      "o": 154,
+      "t": 111,
+      "q": 1797651820677
+    },
+    "batman|bluebird (harper row)": {
+      "p": 1,
+      "o": 154,
+      "t": 105,
+      "q": 1797651820677
+    },
+    "batman|bonk (ben knox)": {
+      "p": 0,
+      "o": 154,
+      "t": 73,
+      "q": 1797651820677
+    },
+    "batman|branden": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651820677
+    },
+    "batman|bronze tiger (benjamin turner)": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651820677
+    },
+    "batman|brother eye": {
+      "p": 1,
+      "o": 154,
+      "t": 97,
+      "q": 1797651820677
+    },
+    "batman|bud and lou": {
+      "p": 3,
+      "o": 154,
+      "t": 92,
+      "q": 1797651820677
+    },
+    "batman|buff": {
+      "p": 0,
+      "o": 154,
+      "t": 90,
+      "q": 1797651820677
+    },
+    "batman|bug man (abner gordon)": {
+      "p": 0,
+      "o": 154,
+      "t": 75,
+      "q": 1797651820677
+    },
+    "batman|calendar girl (page monroe)": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651820677
+    },
+    "batman|calendar man (julian day)": {
+      "p": 1,
+      "o": 154,
+      "t": 120,
+      "q": 1797651820677
+    },
+    "batman|candy": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651820677
+    },
+    "batman|captain atom (nathaniel adam)": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651820677
+    },
+    "batman|captain boomerang (digger harkness)": {
+      "p": 1,
+      "o": 154,
+      "t": 101,
+      "q": 1797651820677
+    },
+    "batman|captain cold (leonard snart)": {
+      "p": 2,
+      "o": 154,
+      "t": 96,
+      "q": 1797651820677
+    },
+    "batman|captain strong (horatio strong)": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651820677
+    },
+    "batman|carmine falcone": {
+      "p": 2,
+      "o": 154,
+      "t": 95,
+      "q": 1797651820677
+    },
+    "batman|cash tankenson": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651820677
+    },
+    "batman|catherine hamilton kane": {
+      "p": 0,
+      "o": 154,
+      "t": 108,
+      "q": 1797651821193
+    },
+    "batman|catman (thomas blake)": {
+      "p": 1,
+      "o": 154,
+      "t": 109,
+      "q": 1797651821193
+    },
+    "batman|catwoman (eiko hasigawa)": {
+      "p": 3,
+      "o": 154,
+      "t": 105,
+      "q": 1797651821193
+    },
+    "batman|catwoman (joan jordan)": {
+      "p": 1,
+      "o": 154,
+      "t": 105,
+      "q": 1797651821193
+    },
+    "batman|catwoman (selina kyle)": {
+      "p": 26,
+      "o": 154,
+      "t": 88,
+      "q": 1797651821193
+    },
+    "batman|chandell": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651821193
+    },
+    "batman|chase meridian": {
+      "p": 0,
+      "o": 154,
+      "t": 111,
+      "q": 1797651821193
+    },
+    "batman|chemo": {
+      "p": 0,
+      "o": 154,
+      "t": 104,
+      "q": 1797651821193
+    },
+    "batman|cheshire (jade nguyen)": {
+      "p": 0,
+      "o": 154,
+      "t": 106,
+      "q": 1797651821193
+    },
+    "batman|chief o'hara": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651821512
+    },
+    "batman|christina bell": {
+      "p": 0,
+      "o": 154,
+      "t": 86,
+      "q": 1797651821512
+    },
+    "batman|chucko (charles buntz)": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651821512
+    },
+    "batman|clayface (basil karlo)": {
+      "p": 3,
+      "o": 154,
+      "t": 83,
+      "q": 1797651821512
+    },
+    "batman|clayface (cassius payne)": {
+      "p": 2,
+      "o": 154,
+      "t": 96,
+      "q": 1797651821512
+    },
+    "batman|clayface (ethan bennett)": {
+      "p": 2,
+      "o": 154,
+      "t": 93,
+      "q": 1797651821512
+    },
+    "batman|clayface (matthew hagen)": {
+      "p": 4,
+      "o": 154,
+      "t": 104,
+      "q": 1797651821512
+    },
+    "batman|clayface (preston payne)": {
+      "p": 3,
+      "o": 154,
+      "t": 105,
+      "q": 1797651821512
+    },
+    "batman|clock king (morris tetch)": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651821512
+    },
+    "batman|clock king (temple fugate)": {
+      "p": 0,
+      "o": 154,
+      "t": 75,
+      "q": 1797651821512
+    },
+    "batman|clock king (william tockman)": {
+      "p": 0,
+      "o": 154,
+      "t": 90,
+      "q": 1797651821512
+    },
+    "batman|cluemaster (arthur brown)": {
+      "p": 0,
+      "o": 154,
+      "t": 107,
+      "q": 1797651821512
+    },
+    "batman|commissioner loeb": {
+      "p": 0,
+      "o": 154,
+      "t": 88,
+      "q": 1797651822218
+    },
+    "batman|condiment king (mitchell mayo)": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651822218
+    },
+    "batman|corvus cawl": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651822218
+    },
+    "batman|count vertigo (werner zytle)": {
+      "p": 0,
+      "o": 154,
+      "t": 101,
+      "q": 1797651822218
+    },
+    "batman|crazy quilt (paul dekker)": {
+      "p": 0,
+      "o": 154,
+      "t": 86,
+      "q": 1797651822218
+    },
+    "batman|creeper (jack ryder)": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651822218
+    },
+    "batman|cressida clarke": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651822218
+    },
+    "batman|crime doctor (bradford thorne)": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651822218
+    },
+    "batman|crispus allen": {
+      "p": 0,
+      "o": 154,
+      "t": 107,
+      "q": 1797651822218
+    },
+    "batman|crystal brown": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651822218
+    },
+    "batman|crytoon": {
+      "p": 0,
+      "o": 154,
+      "t": 82,
+      "q": 1797651822218
+    },
+    "batman|cullen row": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651822218
+    },
+    "batman|cyrus pinkney": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651822218
+    },
+    "batman|d.a.v.e.": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651822218
+    },
+    "batman|daitya": {
+      "p": 0,
+      "o": 154,
+      "t": 103,
+      "q": 1797651822218
+    },
+    "batman|dana tan": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651822218
+    },
+    "batman|dark claw": {
+      "p": 0,
+      "o": 154,
+      "t": 103,
+      "q": 1797651822218
+    },
+    "batman|deacon blackfire": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651822218
+    },
+    "batman|deadshot (floyd lawton)": {
+      "p": 1,
+      "o": 154,
+      "t": 108,
+      "q": 1797651822218
+    },
+    "batman|deathstroke (slade wilson)": {
+      "p": 7,
+      "o": 154,
+      "t": 106,
+      "q": 1797651822218
+    },
+    "batman|dee dee": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651822218
+    },
+    "batman|despero": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651822218
+    },
+    "batman|detective chimp (bobo t. chimpanzee)": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651822218
+    },
+    "batman|doctor daka (tito daka)": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651822218
+    },
+    "batman|doctor moon": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651824100
+    },
+    "batman|doctor phosphorus (alex sartorius)": {
+      "p": 2,
+      "o": 154,
+      "t": 109,
+      "q": 1797651824100
+    },
+    "batman|doctor psycho (edgar cizko)": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651824100
+    },
+    "batman|doctor tzin-tzin": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651824100
+    },
+    "batman|dollmaker (anton schott)": {
+      "p": 0,
+      "o": 154,
+      "t": 83,
+      "q": 1797651824100
+    },
+    "batman|dottie": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651824100
+    },
+    "batman|dove (donald hall)": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651824100
+    },
+    "batman|dracula (count rominoff)": {
+      "p": 1,
+      "o": 154,
+      "t": 97,
+      "q": 1797651824100
+    },
+    "batman|dusty bronco": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651824100
+    },
+    "batman|eclipso (galid)": {
+      "p": 0,
+      "o": 154,
+      "t": 104,
+      "q": 1797651824100
+    },
+    "batman|eduardo flamingo": {
+      "p": 0,
+      "o": 154,
+      "t": 89,
+      "q": 1797651824100
+    },
+    "batman|egghead": {
+      "p": 0,
+      "o": 154,
+      "t": 88,
+      "q": 1797651824468
+    },
+    "batman|eian": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651824468
+    },
+    "batman|el dorado": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651824468
+    },
+    "batman|el gaucho (santiago vargas)": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651824468
+    },
+    "batman|electrocutioner (lester buchinsky)": {
+      "p": 1,
+      "o": 154,
+      "t": 95,
+      "q": 1797651824468
+    },
+    "batman|elise svoboda": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651824468
+    },
+    "batman|ellen yin": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651824468
+    },
+    "batman|equinox": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651824468
+    },
+    "batman|eris": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651824468
+    },
+    "batman|etrigan": {
+      "p": 1,
+      "o": 154,
+      "t": 99,
+      "q": 1797651824468
+    },
+    "batman|everywhere man (john marlowe)": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651824469
+    },
+    "batman|evil receptionist": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651824469
+    },
+    "batman|failsafe": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651825412
+    },
+    "batman|false face": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651825412
+    },
+    "batman|ferris boyle": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651825412
+    },
+    "batman|fire (beatriz da costa)": {
+      "p": 2,
+      "o": 154,
+      "t": 86,
+      "q": 1797651825412
+    },
+    "batman|firebug (joesph rigger)": {
+      "p": 0,
+      "o": 154,
+      "t": 103,
+      "q": 1797651825412
+    },
+    "batman|firefly (garfield lynns)": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651825412
+    },
+    "batman|fish mooney": {
+      "p": 1,
+      "o": 154,
+      "t": 85,
+      "q": 1797651825412
+    },
+    "batman|flamebird (bette kane)": {
+      "p": 0,
+      "o": 154,
+      "t": 112,
+      "q": 1797651825412
+    },
+    "batman|flatline (nika)": {
+      "p": 1,
+      "o": 154,
+      "t": 80,
+      "q": 1797651825412
+    },
+    "batman|floronic man (jason woodrue)": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651825412
+    },
+    "batman|forest ivy": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651825412
+    },
+    "batman|fox (warren lawford)": {
+      "p": 1,
+      "o": 154,
+      "t": 90,
+      "q": 1797651825412
+    },
+    "batman|francine langstrom": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651825412
+    },
+    "batman|francis grey": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651825412
+    },
+    "batman|franco bertinelli": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651825412
+    },
+    "batman|frank boles": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651825412
+    },
+    "batman|frank the plant": {
+      "p": 2,
+      "o": 154,
+      "t": 86,
+      "q": 1797651825413
+    },
+    "batman|gabrielle kane": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651825413
+    },
+    "batman|gentleman ghost (james craddock)": {
+      "p": 1,
+      "o": 154,
+      "t": 103,
+      "q": 1797651825413
+    },
+    "batman|geo-force (brion markov)": {
+      "p": 0,
+      "o": 154,
+      "t": 84,
+      "q": 1797651825413
+    },
+    "batman|germs": {
+      "p": 0,
+      "o": 154,
+      "t": 73,
+      "q": 1797651825413
+    },
+    "batman|ghoul (stewart carter winthorp iii)": {
+      "p": 0,
+      "o": 154,
+      "t": 89,
+      "q": 1797651825413
+    },
+    "batman|gilda dent": {
+      "p": 0,
+      "o": 154,
+      "t": 90,
+      "q": 1797651825413
+    },
+    "batman|gilotina": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651827114
+    },
+    "batman|giovanni zatara": {
+      "p": 1,
+      "o": 154,
+      "t": 96,
+      "q": 1797651827114
+    },
+    "batman|gleek": {
+      "p": 0,
+      "o": 154,
+      "t": 108,
+      "q": 1797651827114
+    },
+    "batman|goliath": {
+      "p": 0,
+      "o": 154,
+      "t": 77,
+      "q": 1797651827114
+    },
+    "batman|gorilla boss (george dyke)": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651827114
+    },
+    "batman|gray ghost (simon trent)": {
+      "p": 1,
+      "o": 154,
+      "t": 101,
+      "q": 1797651827114
+    },
+    "batman|gray wolf": {
+      "p": 0,
+      "o": 154,
+      "t": 106,
+      "q": 1797651827114
+    },
     "batman|grendon": {
       "p": 0,
-      "o": 156,
+      "o": 154,
+      "t": 96,
+      "q": 1797651827114
+    },
+    "batman|h.a.r.d.a.c.": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651827114
+    },
+    "batman|haley the dog": {
+      "p": 1,
+      "o": 154,
+      "t": 115,
+      "q": 1797651827114
+    },
+    "batman|halo (gabrielle doe)": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651827114
+    },
+    "batman|hamilton hill": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651827550
+    },
+    "batman|harley quinn (harleen quinzel)": {
+      "p": 38,
+      "o": 154,
+      "t": 132,
+      "q": 1797651827551
+    },
+    "batman|harvest": {
+      "p": 0,
+      "o": 154,
+      "t": 83,
+      "q": 1797651827551
+    },
+    "batman|harvey bullock": {
+      "p": 1,
+      "o": 154,
+      "t": 89,
+      "q": 1797651827551
+    },
+    "batman|henri ducard": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651827551
+    },
+    "batman|henry adams": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651827551
+    },
+    "batman|hex (jinny hex)": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651827551
+    },
+    "batman|holly robinson": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651827551
+    },
+    "batman|hotwire (yvette brawner)": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651827551
+    },
+    "batman|hound": {
+      "p": 1,
+      "o": 154,
+      "t": 100,
+      "q": 1797651827551
+    },
+    "batman|hourman (rick tyler)": {
+      "p": 2,
+      "o": 154,
+      "t": 80,
+      "q": 1797651827551
+    },
+    "batman|hugo strange": {
+      "p": 2,
+      "o": 154,
       "t": 92,
-      "q": 1797530487471
+      "q": 1797651828578
+    },
+    "batman|huitzilopochtli": {
+      "p": 0,
+      "o": 154,
+      "t": 110,
+      "q": 1797651828579
+    },
+    "batman|humpty dumpty (humphry dumpler)": {
+      "p": 0,
+      "o": 154,
+      "t": 81,
+      "q": 1797651828579
+    },
+    "batman|huntress (helena bertinelli)": {
+      "p": 6,
+      "o": 154,
+      "t": 108,
+      "q": 1797651828579
+    },
+    "batman|hush (thomas elliot)": {
+      "p": 0,
+      "o": 154,
+      "t": 118,
+      "q": 1797651828579
+    },
+    "batman|ian peek": {
+      "p": 0,
+      "o": 154,
+      "t": 113,
+      "q": 1797651828579
+    },
+    "batman|ice (tora olafsdotter)": {
+      "p": 2,
+      "o": 154,
+      "t": 81,
+      "q": 1797651828579
+    },
+    "batman|indigo-1 (iroque)": {
+      "p": 1,
+      "o": 154,
+      "t": 110,
+      "q": 1797651828579
+    },
+    "batman|inque": {
+      "p": 0,
+      "o": 154,
+      "t": 84,
+      "q": 1797651828579
+    },
+    "batman|iog-sotha": {
+      "p": 0,
+      "o": 154,
+      "t": 86,
+      "q": 1797651828579
+    },
+    "batman|j-man": {
+      "p": 0,
+      "o": 154,
+      "t": 118,
+      "q": 1797651828579
+    },
+    "batman|jacob kane": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651828579
+    },
+    "batman|jaguar woman": {
+      "p": 0,
+      "o": 154,
+      "t": 107,
+      "q": 1797651828579
+    },
+    "batman|jakita wagner": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651828579
+    },
+    "batman|james gordon, jr.": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651828580
+    },
+    "batman|jane doe": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651828580
+    },
+    "batman|jarro": {
+      "p": 2,
+      "o": 154,
+      "t": 103,
+      "q": 1797651828580
+    },
+    "batman|jim gordon": {
+      "p": 2,
+      "o": 154,
+      "t": 89,
+      "q": 1797651828580
+    },
+    "batman|jinny hex": {
+      "p": 0,
+      "o": 154,
+      "t": 82,
+      "q": 1797651828580
+    },
+    "batman|joe chill": {
+      "p": 0,
+      "o": 154,
+      "t": 119,
+      "q": 1797651828580
+    },
+    "batman|john doe": {
+      "p": 1,
+      "o": 154,
+      "t": 109,
+      "q": 1797651828580
+    },
+    "batman|john grayson": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651830570
+    },
+    "batman|johnny charisma": {
+      "p": 0,
+      "o": 154,
+      "t": 109,
+      "q": 1797651830570
+    },
+    "batman|johnny viti": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651830570
+    },
+    "batman|joker (arthur fleck)": {
+      "p": 9,
+      "o": 154,
+      "t": 101,
+      "q": 1797651830570
+    },
+    "batman|joker's daughter (duela dent)": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651830570
+    },
+    "batman|julia pennyworth": {
+      "p": 0,
+      "o": 154,
+      "t": 104,
+      "q": 1797651830570
+    },
+    "batman|julie madison": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651830570
+    },
+    "batman|kai li cain": {
+      "p": 1,
+      "o": 154,
+      "t": 113,
+      "q": 1797651830570
+    },
+    "batman|katana (tatsu yamashiro)": {
+      "p": 2,
+      "o": 154,
+      "t": 100,
+      "q": 1797651830570
+    },
+    "batman|kathy duquesne": {
+      "p": 0,
+      "o": 154,
+      "t": 101,
+      "q": 1797651830570
+    },
+    "batman|kestrel": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651830836
+    },
+    "batman|kgbeast (anatoli knyazev)": {
+      "p": 0,
+      "o": 154,
+      "t": 101,
+      "q": 1797651830570
+    },
+    "batman|killer croc (waylon jones)": {
+      "p": 6,
+      "o": 154,
+      "t": 119,
+      "q": 1797651830836
+    },
+    "batman|killer frost (caitlin snow)": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651830836
+    },
+    "batman|killer frost (louise lincoln)": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651830836
+    },
+    "batman|killer moth (drury walker)": {
+      "p": 1,
+      "o": 154,
+      "t": 111,
+      "q": 1797651830836
+    },
+    "batman|king moctezuma": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651830836
+    },
+    "batman|king shark (nanaue)": {
+      "p": 4,
+      "o": 154,
+      "t": 93,
+      "q": 1797651830836
+    },
+    "batman|king snake (edmund dorrance)": {
+      "p": 0,
+      "o": 154,
+      "t": 77,
+      "q": 1797651830836
+    },
+    "batman|king tut (william omaha mcelroy)": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651830836
+    },
+    "batman|kite man (charles brown)": {
+      "p": 1,
+      "o": 154,
+      "t": 115,
+      "q": 1797651830836
+    },
+    "batman|klarion bleak": {
+      "p": 1,
+      "o": 154,
+      "t": 102,
+      "q": 1797651830836
+    },
+    "batman|knight (cyril sheldrake)": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651830837
+    },
+    "batman|kobra (jason burr)": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651831785
+    },
+    "batman|kobra (jeffrey burr)": {
+      "p": 0,
+      "o": 154,
+      "t": 90,
+      "q": 1797651831785
+    },
+    "batman|koko the space-monkey": {
+      "p": 1,
+      "o": 154,
+      "t": 93,
+      "q": 1797651831785
+    },
+    "batman|la dama (amparo cardenas)": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651831785
+    },
+    "batman|lady eve": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651831785
+    },
+    "batman|lady shiva (sandra wu-san)": {
+      "p": 2,
+      "o": 154,
+      "t": 107,
+      "q": 1797651831785
+    },
+    "batman|lawrence the boombox goon": {
+      "p": 0,
+      "o": 154,
+      "t": 86,
+      "q": 1797651831785
+    },
+    "batman|leslie thompkins": {
+      "p": 0,
+      "o": 154,
+      "t": 101,
+      "q": 1797651831785
+    },
+    "batman|lincoln march": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651831785
+    },
+    "batman|lock-up (lyle bolton)": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651831785
+    },
+    "batman|lord death man": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651831785
+    },
+    "batman|lucius fox": {
+      "p": 1,
+      "o": 154,
+      "t": 94,
+      "q": 1797651831785
+    },
+    "batman|lucy quinzel": {
+      "p": 0,
+      "o": 154,
+      "t": 72,
+      "q": 1797651831785
+    },
+    "batman|ludwig prinn": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651831785
+    },
+    "batman|ma parker": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651831785
+    },
+    "batman|mad bomber (ted dymer)": {
+      "p": 0,
+      "o": 154,
+      "t": 79,
+      "q": 1797651831785
+    },
+    "batman|mad hatter (jervis tetch)": {
+      "p": 1,
+      "o": 154,
+      "t": 96,
+      "q": 1797651831785
+    },
+    "batman|magpie (margaret pye)": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651831785
+    },
+    "batman|man-bat (kirk langstrom)": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651831785
+    },
+    "batman|maps mizoguchi": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651831785
+    },
+    "batman|march hare (harriet pratt)": {
+      "p": 0,
+      "o": 154,
+      "t": 75,
+      "q": 1797651831785
+    },
+    "batman|marion grange": {
+      "p": 0,
+      "o": 154,
+      "t": 125,
+      "q": 1797651831785
+    },
+    "batman|marquis jet": {
+      "p": 0,
+      "o": 154,
+      "t": 110,
+      "q": 1797651831785
+    },
+    "batman|marsha, queen of diamonds": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651831785
+    },
+    "batman|martha wayne": {
+      "p": 0,
+      "o": 154,
+      "t": 108,
+      "q": 1797651831785
+    },
+    "batman|mary grayson": {
+      "p": 1,
+      "o": 154,
+      "t": 93,
+      "q": 1797651831785
+    },
+    "batman|max shreck": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651831785
+    },
+    "batman|maxie zeus (maximillian zeus)": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651833373
+    },
+    "batman|maxine gibson": {
+      "p": 0,
+      "o": 154,
+      "t": 74,
+      "q": 1797651833373
+    },
+    "batman|melinda zucco": {
+      "p": 0,
+      "o": 154,
+      "t": 106,
+      "q": 1797651833373
+    },
+    "batman|mighty mom (lisa lorraine)": {
+      "p": 0,
+      "o": 154,
+      "t": 89,
+      "q": 1797651833373
+    },
+    "batman|mirror master (evan mcculloch)": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651833373
+    },
+    "batman|mister bloom": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651833373
+    },
+    "batman|mister freeze (doctor schivel)": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651833373
+    },
+    "batman|mister freeze (victor fries)": {
+      "p": 4,
+      "o": 154,
+      "t": 103,
+      "q": 1797651833373
+    },
+    "batman|mister terrific (terry sloane)": {
+      "p": 0,
+      "o": 154,
+      "t": 119,
+      "q": 1797651833373
+    },
+    "batman|mister toad": {
+      "p": 1,
+      "o": 154,
+      "t": 96,
+      "q": 1797651833373
+    },
+    "batman|mister yakuza (oyabun noguri)": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651833728
+    },
+    "batman|mister zsasz (victor zsasz)": {
+      "p": 0,
+      "o": 154,
+      "t": 110,
+      "q": 1797651833728
+    },
+    "batman|mongal": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651833728
+    },
+    "batman|mr. haly": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651833728
+    },
+    "batman|mr. hammer": {
+      "p": 1,
+      "o": 154,
+      "t": 90,
+      "q": 1797651833728
+    },
+    "batman|music meister": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651833728
+    },
+    "batman|mutant leader": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651834529
+    },
+    "batman|neytiri": {
+      "p": 0,
+      "o": 154,
+      "t": 82,
+      "q": 1797651834529
+    },
+    "batman|nightrunner (bilal asselah)": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651834529
+    },
+    "batman|nightslayer (anton knight)": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651834529
+    },
+    "batman|nightwing (dick grayson)": {
+      "p": 72,
+      "o": 154,
+      "t": 105,
+      "q": 1797651834529
+    },
+    "batman|nobody (morgan ducard)": {
+      "p": 0,
+      "o": 154,
+      "t": 88,
+      "q": 1797651834529
+    },
+    "batman|nocturna (natalia knight)": {
+      "p": 1,
+      "o": 154,
+      "t": 95,
+      "q": 1797651834529
+    },
+    "batman|nora fries": {
+      "p": 1,
+      "o": 154,
+      "t": 105,
+      "q": 1797651834529
+    },
+    "batman|norman s. rotrig": {
+      "p": 0,
+      "o": 154,
+      "t": 81,
+      "q": 1797651834529
+    },
+    "batman|nostromos (carl fowler)": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651834529
+    },
+    "batman|notchka": {
+      "p": 0,
+      "o": 154,
+      "t": 112,
+      "q": 1797651834529
+    },
+    "batman|nyssa raatko": {
+      "p": 0,
+      "o": 154,
+      "t": 121,
+      "q": 1797651834530
+    },
+    "batman|o-sensei": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651834530
+    },
+    "batman|oberon": {
+      "p": 0,
+      "o": 154,
+      "t": 107,
+      "q": 1797651834530
+    },
+    "batman|olive silverlock": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651834530
+    },
+    "batman|onomatopoeia": {
+      "p": 1,
+      "o": 154,
+      "t": 109,
+      "q": 1797651834530
+    },
+    "batman|onyx (onyx adams)": {
+      "p": 0,
+      "o": 154,
+      "t": 82,
+      "q": 1797651834530
+    },
+    "batman|orca (grace balin)": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651834530
+    },
+    "batman|osolotl": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651834530
+    },
+    "batman|oswald cobblepot": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651834530
+    },
+    "batman|pack rat (harry loomis)": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651834530
+    },
+    "batman|pedro de alvarado": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651834530
+    },
+    "batman|penelope young": {
+      "p": 0,
+      "o": 154,
+      "t": 101,
+      "q": 1797651834530
+    },
+    "batman|phantasm (andrea beaumont)": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651834531
+    },
+    "batman|phantom lady (sandra knight)": {
+      "p": 0,
+      "o": 154,
+      "t": 115,
+      "q": 1797651834531
+    },
+    "batman|phantom-one": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651834531
+    },
+    "batman|philo zeiss": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651834531
+    },
+    "batman|plastic man (patrick o'brian)": {
+      "p": 2,
+      "o": 154,
+      "t": 91,
+      "q": 1797651834531
+    },
+    "batman|plastique (bette sans souci)": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651836503
+    },
+    "batman|poison ivy (pamela isley)": {
+      "p": 30,
+      "o": 154,
+      "t": 92,
+      "q": 1797651836503
+    },
+    "batman|polka-dot man (abner krill)": {
+      "p": 1,
+      "o": 154,
+      "t": 94,
+      "q": 1797651836503
+    },
+    "batman|prank (donnie)": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651836503
+    },
+    "batman|prof haley": {
+      "p": 0,
+      "o": 154,
+      "t": 103,
+      "q": 1797651836503
+    },
+    "batman|professor manfurd": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651836503
+    },
+    "batman|professor pyg (lazlo valentin)": {
+      "p": 0,
+      "o": 154,
+      "t": 116,
+      "q": 1797651836503
+    },
+    "batman|punch": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651836503
+    },
+    "batman|punch & judy": {
+      "p": 0,
+      "o": 154,
+      "t": 116,
+      "q": 1797651836503
+    },
+    "batman|queen of fables (tsaritsa)": {
+      "p": 1,
+      "o": 154,
+      "t": 100,
+      "q": 1797651836503
+    },
+    "batman|quincy sharp": {
+      "p": 1,
+      "o": 154,
+      "t": 96,
+      "q": 1797651836503
+    },
+    "batman|ra's al ghul": {
+      "p": 2,
+      "o": 154,
+      "t": 105,
+      "q": 1797651836849
+    },
+    "batman|rachel dawes": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651836849
+    },
+    "batman|rag doll (peter merkel, jr.)": {
+      "p": 0,
+      "o": 154,
+      "t": 120,
+      "q": 1797651836849
+    },
+    "batman|rag doll (peter merkel)": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651836849
+    },
+    "batman|ratcatcher (otis flannegan)": {
+      "p": 0,
+      "o": 154,
+      "t": 109,
+      "q": 1797651836849
+    },
+    "batman|raymond bell": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651837484
+    },
+    "batman|raymond underhill": {
+      "p": 0,
+      "o": 154,
+      "t": 78,
+      "q": 1797651837484
+    },
+    "batman|red hood (jason todd)": {
+      "p": 53,
+      "o": 154,
+      "t": 79,
+      "q": 1797651837484
+    },
+    "batman|red robin (tim drake)": {
+      "p": 29,
+      "o": 154,
+      "t": 79,
+      "q": 1797651837484
+    },
+    "batman|red ryan": {
+      "p": 0,
+      "o": 154,
+      "t": 103,
+      "q": 1797651837484
+    },
+    "batman|redbird": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651837484
+    },
+    "batman|richard dragon": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651837484
+    },
+    "batman|ricky 'loose lips' leblanc": {
+      "p": 0,
+      "o": 154,
+      "t": 86,
+      "q": 1797651837484
+    },
+    "batman|riko sheridan": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651837484
+    },
+    "batman|rip hunter": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651837484
+    },
+    "batman|robin": {
+      "p": 30,
+      "o": 154,
+      "t": 103,
+      "q": 1797651837485
+    },
+    "batman|robin (carrie kelley)": {
+      "p": 3,
+      "o": 154,
+      "t": 100,
+      "q": 1797651837485
+    },
+    "batman|robin (damian wayne)": {
+      "p": 25,
+      "o": 154,
+      "t": 100,
+      "q": 1797651837485
+    },
+    "batman|robin (dexter dent)": {
+      "p": 2,
+      "o": 154,
+      "t": 98,
+      "q": 1797651837485
+    },
+    "batman|robin (drake winston)": {
+      "p": 1,
+      "o": 154,
+      "t": 113,
+      "q": 1797651837485
+    },
+    "batman|robin (just imagine universe)": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651837485
+    },
+    "batman|robin (talia kane)": {
+      "p": 2,
+      "o": 154,
+      "t": 86,
+      "q": 1797651837485
+    },
+    "batman|rocky davis": {
+      "p": 0,
+      "o": 154,
+      "t": 103,
+      "q": 1797651837485
+    },
+    "batman|roland daggett": {
+      "p": 0,
+      "o": 154,
+      "t": 103,
+      "q": 1797651837485
+    },
+    "batman|ronald cobblepot": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651837485
+    },
+    "batman|rosalie rowan": {
+      "p": 1,
+      "o": 154,
+      "t": 104,
+      "q": 1797651837485
+    },
+    "batman|roxanne ballantine": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651837485
+    },
+    "batman|roxy rocket (roxanne sutton)": {
+      "p": 0,
+      "o": 154,
+      "t": 101,
+      "q": 1797651837485
+    },
+    "batman|rupert thorne": {
+      "p": 0,
+      "o": 154,
+      "t": 75,
+      "q": 1797651837485
+    },
+    "batman|safiyah sohail": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651837485
+    },
+    "batman|sal maroni": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651837485
+    },
+    "batman|samurai (toshio eto)": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651837485
+    },
+    "batman|sandman": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651837485
+    },
+    "batman|sanjay tawde": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651837485
+    },
+    "batman|santa claus": {
+      "p": 1,
+      "o": 154,
+      "t": 103,
+      "q": 1797651838123
+    },
+    "batman|sarah essen": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651838123
+    },
+    "batman|sarge steel": {
+      "p": 0,
+      "o": 154,
+      "t": 74,
+      "q": 1797651838124
+    },
+    "batman|scarecrow (jonathan crane)": {
+      "p": 6,
+      "o": 154,
+      "t": 107,
+      "q": 1797651838124
+    },
+    "batman|schlangenfaust": {
+      "p": 0,
+      "o": 154,
+      "t": 108,
+      "q": 1797651838124
+    },
+    "batman|scorn (andy mallory)": {
+      "p": 0,
+      "o": 154,
+      "t": 101,
+      "q": 1797651838124
+    },
+    "batman|sensei": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651838124
+    },
+    "batman|shadow thief (carl sands)": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651838124
+    },
+    "batman|shaka": {
+      "p": 0,
+      "o": 154,
+      "t": 83,
+      "q": 1797651838124
+    },
+    "batman|shame": {
+      "p": 0,
+      "o": 154,
+      "t": 101,
+      "q": 1797651838447
+    },
+    "batman|shark (gunther hardwicke)": {
+      "p": 0,
+      "o": 154,
+      "t": 82,
+      "q": 1797651838447
+    },
+    "batman|sickle": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651838447
+    },
+    "batman|sid the squid (sidney debris)": {
+      "p": 0,
+      "o": 154,
+      "t": 77,
+      "q": 1797651838447
+    },
+    "batman|silver st. cloud": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651838447
+    },
+    "batman|silverback": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651838447
+    },
+    "batman|simon stagg": {
+      "p": 0,
+      "o": 154,
+      "t": 89,
+      "q": 1797651838977
+    },
+    "batman|simon the pieman": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651838977
+    },
+    "batman|sin (cynthia lance)": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651838977
+    },
+    "batman|skeets": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651838977
+    },
+    "batman|slam bradley": {
+      "p": 0,
+      "o": 154,
+      "t": 107,
+      "q": 1797651838977
+    },
+    "batman|snowflame (stefan)": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651838977
+    },
+    "batman|sofia falcone": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651838977
+    },
+    "batman|solomon grundy (cyrus gold)": {
+      "p": 0,
+      "o": 154,
+      "t": 110,
+      "q": 1797651838977
+    },
+    "batman|sonia alcana": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651838977
+    },
+    "batman|sonia zucco": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651838977
+    },
+    "batman|sophie moore": {
+      "p": 0,
+      "o": 154,
+      "t": 94,
+      "q": 1797651838977
+    },
+    "batman|space cabbie": {
+      "p": 0,
+      "o": 154,
+      "t": 105,
+      "q": 1797651838977
+    },
+    "batman|spoiler (stephanie brown)": {
+      "p": 13,
+      "o": 154,
+      "t": 83,
+      "q": 1797651838977
+    },
+    "batman|starro": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651838977
+    },
+    "batman|stefano mandragora": {
+      "p": 0,
+      "o": 154,
+      "t": 89,
+      "q": 1797651838977
+    },
+    "batman|stompa": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651838977
+    },
+    "batman|summer gleeson": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651838977
+    },
+    "batman|sy borgman": {
+      "p": 0,
+      "o": 154,
+      "t": 89,
+      "q": 1797651838977
+    },
+    "batman|takeo": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651839424
+    },
+    "batman|talia al ghul": {
+      "p": 3,
+      "o": 154,
+      "t": 76,
+      "q": 1797651839424
+    },
+    "batman|talon (william cobb)": {
+      "p": 0,
+      "o": 154,
+      "t": 107,
+      "q": 1797651839424
+    },
+    "batman|tap dance": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651839424
+    },
+    "batman|teddy lupus": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651839424
+    },
+    "batman|teekl": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651839424
+    },
+    "batman|ten (melanie walker)": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651839424
+    },
+    "batman|terminal (carter wilson)": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651839424
+    },
+    "batman|the archer": {
+      "p": 0,
+      "o": 154,
+      "t": 89,
+      "q": 1797651839424
+    },
+    "batman|the bat man of shanghai": {
+      "p": 0,
+      "o": 154,
+      "t": 109,
+      "q": 1797651839424
+    },
+    "batman|the bookworm": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651839424
+    },
+    "batman|the calculator (noah kuttler)": {
+      "p": 0,
+      "o": 154,
+      "t": 110,
+      "q": 1797651839776
+    },
+    "batman|the eraser (leonard fiasco)": {
+      "p": 0,
+      "o": 154,
+      "t": 97,
+      "q": 1797651839776
+    },
+    "batman|the gotham butcher (felix harmon)": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651839776
+    },
+    "batman|the heretic": {
+      "p": 0,
+      "o": 154,
+      "t": 80,
+      "q": 1797651839776
+    },
+    "batman|the human bomb (roy lincoln)": {
+      "p": 0,
+      "o": 154,
+      "t": 78,
+      "q": 1797651839776
+    },
+    "batman|the joker": {
+      "p": 33,
+      "o": 154,
+      "t": 116,
+      "q": 1797651839776
+    },
+    "batman|the joker (yoka)": {
+      "p": 0,
+      "o": 154,
+      "t": 104,
+      "q": 1797651839776
+    },
+    "batman|the kabuki twins": {
+      "p": 0,
+      "o": 154,
+      "t": 84,
+      "q": 1797651839776
+    },
+    "batman|the key": {
+      "p": 0,
+      "o": 154,
+      "t": 88,
+      "q": 1797651839776
+    },
+    "batman|the minedroid": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651839776
+    },
+    "batman|the minstrel": {
+      "p": 0,
+      "o": 154,
+      "t": 110,
+      "q": 1797651839776
+    },
+    "batman|the penguin (oswald cobblepot)": {
+      "p": 5,
+      "o": 154,
+      "t": 102,
+      "q": 1797651839776
+    },
+    "batman|the penguin (oswalda cobblepot)": {
+      "p": 1,
+      "o": 154,
+      "t": 111,
+      "q": 1797651840175
+    },
+    "batman|the puzzler": {
+      "p": 0,
+      "o": 154,
+      "t": 88,
+      "q": 1797651840175
+    },
+    "batman|the question (renee montoya)": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651840175
+    },
+    "batman|the ray (langford terrill)": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651840175
+    },
+    "batman|the riddler (edward nygma)": {
+      "p": 7,
+      "o": 154,
+      "t": 92,
+      "q": 1797651840175
+    },
+    "batman|the thinker (clifford devoe)": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651842688
+    },
+    "batman|the toymaker (cosmo krank)": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651842688
+    },
+    "batman|the wizard (carter)": {
+      "p": 0,
+      "o": 154,
+      "t": 104,
+      "q": 1797651842688
+    },
+    "batman|thomas wayne": {
+      "p": 1,
+      "o": 154,
+      "t": 111,
+      "q": 1797651842689
+    },
+    "batman|tigress (paula brooks)": {
+      "p": 0,
+      "o": 154,
+      "t": 102,
+      "q": 1797651842689
+    },
+    "batman|tin": {
+      "p": 0,
+      "o": 154,
+      "t": 83,
+      "q": 1797651842689
+    },
+    "batman|tiny": {
+      "p": 1,
+      "o": 154,
+      "t": 102,
+      "q": 1797651842689
+    },
+    "batman|tobias whale": {
+      "p": 0,
+      "o": 154,
+      "t": 83,
+      "q": 1797651842689
+    },
+    "batman|toltecatzin": {
+      "p": 0,
+      "o": 154,
+      "t": 85,
+      "q": 1797651842689
+    },
+    "batman|tony zucco": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651842689
+    },
+    "batman|tracey buxton": {
+      "p": 0,
+      "o": 154,
+      "t": 104,
+      "q": 1797651842689
+    },
+    "batman|tweedledum and tweedledee": {
+      "p": 0,
+      "o": 154,
+      "t": 93,
+      "q": 1797651842689
+    },
+    "batman|two-face (gilda dent)": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651842689
+    },
+    "batman|two-face (harvey dent)": {
+      "p": 9,
+      "o": 154,
+      "t": 99,
+      "q": 1797651842689
+    },
+    "batman|two-face (hernan cortes)": {
+      "p": 0,
+      "o": 154,
+      "t": 118,
+      "q": 1797651842689
+    },
+    "batman|two-face (jessica dent)": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651842689
+    },
+    "batman|ubu": {
+      "p": 0,
+      "o": 154,
+      "t": 90,
+      "q": 1797651844943
+    },
+    "batman|ultra-humanite": {
+      "p": 0,
+      "o": 154,
+      "t": 106,
+      "q": 1797651844943
+    },
+    "batman|uncle sam": {
+      "p": 0,
+      "o": 154,
+      "t": 95,
+      "q": 1797651844943
+    },
+    "batman|ventriloquist (arnold wesker)": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651844943
+    },
+    "batman|ventriloquist (peyton riley)": {
+      "p": 0,
+      "o": 154,
+      "t": 87,
+      "q": 1797651844943
+    },
+    "batman|verity pennyworth": {
+      "p": 0,
+      "o": 154,
+      "t": 107,
+      "q": 1797651844943
+    },
+    "batman|vesper fairchild": {
+      "p": 0,
+      "o": 154,
+      "t": 107,
+      "q": 1797651844943
+    },
+    "batman|vicki vale": {
+      "p": 1,
+      "o": 154,
+      "t": 117,
+      "q": 1797651844943
+    },
+    "batman|victor aguilar": {
+      "p": 0,
+      "o": 154,
+      "t": 98,
+      "q": 1797651844943
+    },
+    "batman|victor fries jr.": {
+      "p": 0,
+      "o": 154,
+      "t": 76,
+      "q": 1797651844943
+    },
+    "batman|vigilante (greg sanders)": {
+      "p": 0,
+      "o": 154,
+      "t": 86,
+      "q": 1797651844943
+    },
+    "batman|vulture (armand lydecker)": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651844943
+    },
+    "batman|warden joseph": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651844943
+    },
+    "batman|warhawk (rex stewart)": {
+      "p": 0,
+      "o": 154,
+      "t": 90,
+      "q": 1797651844943
+    },
+    "batman|werewolf (anthony lupus)": {
+      "p": 0,
+      "o": 154,
+      "t": 92,
+      "q": 1797651844943
+    },
+    "batman|white canary": {
+      "p": 0,
+      "o": 154,
+      "t": 100,
+      "q": 1797651844944
+    },
+    "batman|wing (wing how)": {
+      "p": 0,
+      "o": 154,
+      "t": 96,
+      "q": 1797651844944
+    },
+    "batman|woof": {
+      "p": 0,
+      "o": 154,
+      "t": 80,
+      "q": 1797651844944
+    },
+    "batman|wotan": {
+      "p": 0,
+      "o": 154,
+      "t": 117,
+      "q": 1797651845448
+    },
+    "batman|wrath (william mallory)": {
+      "p": 0,
+      "o": 154,
+      "t": 91,
+      "q": 1797651845448
+    },
+    "batman|zarbor": {
+      "p": 0,
+      "o": 154,
+      "t": 99,
+      "q": 1797651845448
+    },
+    "batman|zelda the great": {
+      "p": 0,
+      "o": 154,
+      "t": 106,
+      "q": 1797651845448
+    },
+    "batman|zeta": {
+      "p": 0,
+      "o": 154,
+      "t": 103,
+      "q": 1797651845448
     },
     "bayonetta|rodin": {
       "p": 3,
@@ -1291,6 +4333,12 @@
       "o": 87,
       "t": 85,
       "q": 1797530289164
+    },
+    "dc|the batman who laughs (bruce wayne)": {
+      "p": 17,
+      "o": 137,
+      "t": 99,
+      "q": 1797651839424
     },
     "deadman wonderland|idaki hitara": {
       "p": 0,
@@ -4784,6 +7832,12 @@
       "t": 96,
       "q": 1797530402440
     },
+    "one piece|batman": {
+      "p": 4,
+      "o": 1214,
+      "t": 148,
+      "q": 1797651819278
+    },
     "one piece|carmel": {
       "p": 4,
       "o": 1261,
@@ -6343,6 +9397,66 @@
       "t": 103,
       "q": 1797530536140
     },
+    "the batman (2022)|alfred": {
+      "p": 7,
+      "o": 121,
+      "t": 92,
+      "q": 1797651812150
+    },
+    "the batman (2022)|batman": {
+      "p": 57,
+      "o": 121,
+      "t": 129,
+      "q": 1797651819278
+    },
+    "the batman (2022)|bruce wayne": {
+      "p": 53,
+      "o": 121,
+      "t": 137,
+      "q": 1797651820677
+    },
+    "the batman (2022)|carmine falcone": {
+      "p": 7,
+      "o": 121,
+      "t": 113,
+      "q": 1797651820677
+    },
+    "the batman (2022)|cat woman": {
+      "p": 18,
+      "o": 121,
+      "t": 96,
+      "q": 1797651821193
+    },
+    "the batman (2022)|gil conson": {
+      "p": 7,
+      "o": 121,
+      "t": 112,
+      "q": 1797651825413
+    },
+    "the batman (2022)|james gordon": {
+      "p": 10,
+      "o": 121,
+      "t": 100,
+      "q": 1797651828580
+    },
+    "the batman (2022)|penguin": {
+      "p": 12,
+      "o": 121,
+      "t": 134,
+      "q": 1797651834530
+    },
+    "the batman (2022)|selina kyle": {
+      "p": 21,
+      "o": 121,
+      "t": 114,
+      "q": 1797651838124
+    },
+    "the batman (2022)|the riddler": {
+      "p": 15,
+      "o": 121,
+      "t": 106,
+      "q": 1797651840175
+    },
     "the binding of isaac|lazarus": {
       "p": 2,
       "o": 130,
@@ -6456,6 +9570,12 @@
       "o": 240,
       "t": 95,
       "q": 1797530536727
+    },
+    "the lego movie|batman": {
+      "p": 19,
+      "o": 24,
+      "t": 129,
+      "q": 1797651819278
     },
     "the magnus archives|the buried": {
       "p": 2,
