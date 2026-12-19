@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19T04:27:13.259Z",
+  "updatedAt": "2026-12-19T04:28:47.798Z",
   "v2": {
     ".hack|macha": {
       "p": 2,
@@ -4340,6 +4340,12 @@
       "t": 99,
       "q": 1797651839424
     },
+    "dead cells|the beheaded": {
+      "p": 5,
+      "o": 43,
+      "t": 24,
+      "q": 1797654466960
+    },
     "deadman wonderland|idaki hitara": {
       "p": 0,
       "o": 37,
@@ -6790,9 +6796,9 @@
     },
     "kirby|kirby-saurus": {
       "p": 2,
-      "o": 81,
-      "t": 90,
-      "q": 1797555938284
+      "o": 77,
+      "t": 91,
+      "q": 1797654460987
     },
     "kirby|lalala": {
       "p": 0,
@@ -7862,11 +7868,71 @@
       "t": 138,
       "q": 1797651449384
     },
+    "one piece|chouchou": {
+      "p": 19,
+      "o": 1217,
+      "t": 154,
+      "q": 1797654460985
+    },
+    "one piece|chuji": {
+      "p": 4,
+      "o": 1217,
+      "t": 147,
+      "q": 1797654460985
+    },
+    "one piece|demaro black": {
+      "p": 2,
+      "o": 1217,
+      "t": 143,
+      "q": 1797654460986
+    },
+    "one piece|den den mushi": {
+      "p": 4,
+      "o": 1217,
+      "t": 147,
+      "q": 1797654460986
+    },
+    "one piece|drip": {
+      "p": 1,
+      "o": 1217,
+      "t": 150,
+      "q": 1797654460986
+    },
+    "one piece|duval": {
+      "p": 0,
+      "o": 1217,
+      "t": 155,
+      "q": 1797654460986
+    },
+    "one piece|earth boss": {
+      "p": 3,
+      "o": 1217,
+      "t": 153,
+      "q": 1797654460986
+    },
+    "one piece|edward weevil": {
+      "p": 2,
+      "o": 1217,
+      "t": 149,
+      "q": 1797654460986
+    },
     "one piece|eric": {
       "p": 3,
       "o": 1261,
       "t": 119,
       "q": 1797530402440
+    },
+    "one piece|funkfreed": {
+      "p": 1,
+      "o": 1217,
+      "t": 147,
+      "q": 1797654460986
+    },
+    "one piece|going merry's klabautermann": {
+      "p": 9,
+      "o": 1217,
+      "t": 128,
+      "q": 1797654460986
     },
     "one piece|goki": {
       "p": 1,
@@ -7886,11 +7952,23 @@
       "t": 120,
       "q": 1797530402440
     },
+    "one piece|gonbe": {
+      "p": 2,
+      "o": 1217,
+      "t": 137,
+      "q": 1797654460986
+    },
     "one piece|hamburg": {
       "p": 0,
       "o": 100,
       "t": 153,
       "q": 1797651458313
+    },
+    "one piece|hattori": {
+      "p": 12,
+      "o": 1217,
+      "t": 137,
+      "q": 1797654460986
     },
     "one piece|hina": {
       "p": 10,
@@ -7898,11 +7976,167 @@
       "t": 130,
       "q": 1797530402440
     },
+    "one piece|hoe": {
+      "p": 4,
+      "o": 1217,
+      "t": 170,
+      "q": 1797654460986
+    },
+    "one piece|holy": {
+      "p": 4,
+      "o": 1217,
+      "t": 146,
+      "q": 1797654460986
+    },
+    "one piece|inuppe": {
+      "p": 2,
+      "o": 1217,
+      "t": 139,
+      "q": 1797654460986
+    },
+    "one piece|iscat": {
+      "p": 5,
+      "o": 1217,
+      "t": 137,
+      "q": 1797654460986
+    },
+    "one piece|jigoro": {
+      "p": 1,
+      "o": 1217,
+      "t": 161,
+      "q": 1797654460986
+    },
+    "one piece|karoo": {
+      "p": 15,
+      "o": 1217,
+      "t": 154,
+      "q": 1797654460986
+    },
+    "one piece|kashigami": {
+      "p": 3,
+      "o": 1217,
+      "t": 139,
+      "q": 1797654460986
+    },
+    "one piece|komachiyo": {
+      "p": 3,
+      "o": 1217,
+      "t": 131,
+      "q": 1797654460988
+    },
+    "one piece|kumashi": {
+      "p": 3,
+      "o": 1217,
+      "t": 146,
+      "q": 1797654460988
+    },
+    "one piece|kung-fu dugong": {
+      "p": 3,
+      "o": 1217,
+      "t": 139,
+      "q": 1797654460988
+    },
+    "one piece|laboon": {
+      "p": 22,
+      "o": 1217,
+      "t": 158,
+      "q": 1797654465696
+    },
+    "one piece|lapahn": {
+      "p": 2,
+      "o": 1217,
+      "t": 146,
+      "q": 1797654465696
+    },
+    "one piece|lassoo": {
+      "p": 2,
+      "o": 1217,
+      "t": 137,
+      "q": 1797654465696
+    },
+    "one piece|lord of the coast": {
+      "p": 2,
+      "o": 1217,
+      "t": 156,
+      "q": 1797654465697
+    },
+    "one piece|megalo": {
+      "p": 3,
+      "o": 1217,
+      "t": 132,
+      "q": 1797654465697
+    },
+    "one piece|miss friday": {
+      "p": 3,
+      "o": 1217,
+      "t": 156,
+      "q": 1797654465697
+    },
+    "one piece|mocdonald": {
+      "p": 0,
+      "o": 1217,
+      "t": 141,
+      "q": 1797654465697
+    },
+    "one piece|momoo": {
+      "p": 6,
+      "o": 1217,
+      "t": 154,
+      "q": 1797654465697
+    },
+    "one piece|monkey d. luffy": {
+      "p": 293,
+      "o": 1217,
+      "t": 165,
+      "q": 1797654465697
+    },
+    "one piece|motobaro": {
+      "p": 1,
+      "o": 1217,
+      "t": 137,
+      "q": 1797654465697
+    },
+    "one piece|mounblutain": {
+      "p": 2,
+      "o": 1217,
+      "t": 138,
+      "q": 1797654465697
+    },
+    "one piece|mr. 13": {
+      "p": 2,
+      "o": 1217,
+      "t": 146,
+      "q": 1797654465697
+    },
     "one piece|muginn": {
       "p": 1,
       "o": 1261,
       "t": 123,
       "q": 1797530402440
+    },
+    "one piece|napoleon": {
+      "p": 1,
+      "o": 1217,
+      "t": 146,
+      "q": 1797654465701
+    },
+    "one piece|needle god": {
+      "p": 0,
+      "o": 1217,
+      "t": 148,
+      "q": 1797654465705
+    },
+    "one piece|nola": {
+      "p": 2,
+      "o": 1217,
+      "t": 127,
+      "q": 1797654465705
+    },
+    "one piece|nora gitsune": {
+      "p": 1,
+      "o": 1217,
+      "t": 136,
+      "q": 1797654465705
     },
     "one piece|nyasha": {
       "p": 1,
@@ -7910,28 +8144,184 @@
       "t": 133,
       "q": 1797530402440
     },
-    "one piece|richie": {
+    "one piece|onimaru": {
       "p": 1,
-      "o": 1261,
-      "t": 129,
-      "q": 1797530402440
+      "o": 1217,
+      "t": 145,
+      "q": 1797654465705
+    },
+    "one piece|pandaman": {
+      "p": 6,
+      "o": 1217,
+      "t": 155,
+      "q": 1797654465705
+    },
+    "one piece|pandawoman": {
+      "p": 0,
+      "o": 1217,
+      "t": 146,
+      "q": 1797654466142
+    },
+    "one piece|pandora": {
+      "p": 2,
+      "o": 1217,
+      "t": 156,
+      "q": 1797654466142
+    },
+    "one piece|pappag": {
+      "p": 4,
+      "o": 1217,
+      "t": 145,
+      "q": 1797654466142
+    },
+    "one piece|pierre": {
+      "p": 2,
+      "o": 1217,
+      "t": 146,
+      "q": 1797654466142
+    },
+    "one piece|piiman": {
+      "p": 1,
+      "o": 1217,
+      "t": 145,
+      "q": 1797654466142
+    },
+    "one piece|piper": {
+      "p": 0,
+      "o": 1217,
+      "t": 152,
+      "q": 1797654466142
+    },
+    "one piece|pochi": {
+      "p": 1,
+      "o": 1217,
+      "t": 154,
+      "q": 1797654466466
+    },
+    "one piece|prometheus": {
+      "p": 3,
+      "o": 1217,
+      "t": 154,
+      "q": 1797654466466
+    },
+    "one piece|queen mama chanter": {
+      "p": 1,
+      "o": 1217,
+      "t": 140,
+      "q": 1797654466466
+    },
+    "one piece|rabiyan": {
+      "p": 1,
+      "o": 1217,
+      "t": 152,
+      "q": 1797654466466
+    },
+    "one piece|ragnir": {
+      "p": 9,
+      "o": 1217,
+      "t": 131,
+      "q": 1797654466466
+    },
+    "one piece|richie": {
+      "p": 0,
+      "o": 1217,
+      "t": 143,
+      "q": 1797654466466
+    },
+    "one piece|ryu": {
+      "p": 1,
+      "o": 1217,
+      "t": 141,
+      "q": 1797654466466
+    },
+    "one piece|ryunosuke": {
+      "p": 5,
+      "o": 1217,
+      "t": 153,
+      "q": 1797654466466
+    },
+    "one piece|salome": {
+      "p": 2,
+      "o": 1217,
+      "t": 126,
+      "q": 1797654466466
+    },
+    "one piece|seamars": {
+      "p": 2,
+      "o": 1217,
+      "t": 159,
+      "q": 1797654466466
+    },
+    "one piece|sengoku's goat": {
+      "p": 3,
+      "o": 1217,
+      "t": 142,
+      "q": 1797654466466
+    },
+    "one piece|shelly": {
+      "p": 3,
+      "o": 1217,
+      "t": 131,
+      "q": 1797654466466
     },
     "one piece|shirahoshi": {
       "p": 23,
       "o": 85,
       "q": 1797551141231
     },
+    "one piece|smiley": {
+      "p": 2,
+      "o": 1217,
+      "t": 122,
+      "q": 1797654466466
+    },
+    "one piece|sodom": {
+      "p": 0,
+      "o": 1217,
+      "t": 152,
+      "q": 1797654466466
+    },
     "one piece|stronger": {
       "p": 2,
-      "o": 100,
-      "t": 137,
-      "q": 1797555796478
+      "o": 1217,
+      "t": 150,
+      "q": 1797654466467
+    },
+    "one piece|su": {
+      "p": 2,
+      "o": 1217,
+      "t": 167,
+      "q": 1797654466467
+    },
+    "one piece|sunny": {
+      "p": 18,
+      "o": 1217,
+      "t": 186,
+      "q": 1797654466467
+    },
+    "one piece|surume": {
+      "p": 3,
+      "o": 1217,
+      "t": 141,
+      "q": 1797654466467
     },
     "one piece|suzume": {
       "p": 1,
-      "o": 1261,
-      "t": 115,
-      "q": 1797530288180
+      "o": 1217,
+      "t": 121,
+      "q": 1797654466960
+    },
+    "one piece|tamanegi": {
+      "p": 1,
+      "o": 1217,
+      "t": 137,
+      "q": 1797654466960
+    },
+    "one piece|tararan": {
+      "p": 1,
+      "o": 1217,
+      "t": 128,
+      "q": 1797654466960
     },
     "one piece|tonoyasu": {
       "p": 4,
@@ -7939,17 +8329,65 @@
       "t": 137,
       "q": 1797530402440
     },
+    "one piece|tyrannosaurus": {
+      "p": 4,
+      "o": 1217,
+      "t": 130,
+      "q": 1797654466960
+    },
+    "one piece|ucy": {
+      "p": 1,
+      "o": 1217,
+      "t": 127,
+      "q": 1797654466960
+    },
+    "one piece|unforgivable mask": {
+      "p": 1,
+      "o": 1217,
+      "t": 149,
+      "q": 1797654466960
+    },
     "one piece|uni": {
       "p": 1,
       "o": 1261,
       "t": 124,
       "q": 1797530402440
     },
+    "one piece|unigaro": {
+      "p": 1,
+      "o": 1217,
+      "t": 133,
+      "q": 1797654466960
+    },
     "one piece|urban": {
       "p": 1,
       "o": 1217,
       "t": 149,
       "q": 1797651726383
+    },
+    "one piece|ushiano": {
+      "p": 1,
+      "o": 1217,
+      "t": 152,
+      "q": 1797654466960
+    },
+    "one piece|victoria cindry": {
+      "p": 5,
+      "o": 1217,
+      "t": 143,
+      "q": 1797654466960
+    },
+    "one piece|zeus": {
+      "p": 4,
+      "o": 1217,
+      "t": 137,
+      "q": 1797654466960
+    },
+    "one piece|zunesha": {
+      "p": 10,
+      "o": 1217,
+      "t": 130,
+      "q": 1797654466960
     },
     "ore no imouto ga konnani kawaii wake ga nai|ria hagry": {
       "p": 0,
@@ -8088,6 +8526,294 @@
       "o": 123,
       "t": 101,
       "q": 1797530531770
+    },
+    "pokemon, geracao i|abra": {
+      "p": 27,
+      "o": 1365,
+      "t": 2,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|aerodactyl": {
+      "p": 4,
+      "o": 1365,
+      "t": 2,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|arbok": {
+      "p": 7,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441293
+    },
+    "pokemon, geracao i|caterpie": {
+      "p": 12,
+      "o": 1365,
+      "t": 3,
+      "q": 1797654441293
+    },
+    "pokemon, geracao i|charizard": {
+      "p": 81,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441293
+    },
+    "pokemon, geracao i|charmander": {
+      "p": 66,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441293
+    },
+    "pokemon, geracao i|dratini": {
+      "p": 30,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654442757
+    },
+    "pokemon, geracao i|drowzee": {
+      "p": 2,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|eevee": {
+      "p": 131,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|jigglypuff": {
+      "p": 42,
+      "o": 1365,
+      "t": 2,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|kabuto": {
+      "p": 6,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|koffing": {
+      "p": 1,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|krabby": {
+      "p": 5,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|lickitung": {
+      "p": 5,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|machop": {
+      "p": 6,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|magnemite": {
+      "p": 10,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|meowth": {
+      "p": 45,
+      "o": 1365,
+      "t": 2,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|mew": {
+      "p": 67,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654442757
+    },
+    "pokemon, geracao i|moltres": {
+      "p": 14,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|nidoran♀": {
+      "p": 5,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|paras": {
+      "p": 6,
+      "o": 1365,
+      "t": 2,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|pikachu": {
+      "p": 72,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441293
+    },
+    "pokemon, geracao i|sandshrew": {
+      "p": 9,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|shellder": {
+      "p": 7,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao i|weedle": {
+      "p": 6,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441293
+    },
+    "pokemon, geracao i|zubat": {
+      "p": 5,
+      "o": 1365,
+      "t": 1,
+      "q": 1797654441294
+    },
+    "pokemon, geracao ii|celebi": {
+      "p": 18,
+      "o": 317,
+      "t": 1,
+      "q": 1797654443450
+    },
+    "pokemon, geracao ii|espeon": {
+      "p": 92,
+      "o": 317,
+      "t": 1,
+      "q": 1797654443198
+    },
+    "pokemon, geracao ii|ho-oh": {
+      "p": 14,
+      "o": 317,
+      "t": 1,
+      "q": 1797654443450
+    },
+    "pokemon, geracao ii|hoothoot": {
+      "p": 2,
+      "o": 317,
+      "t": 2,
+      "q": 1797654442757
+    },
+    "pokemon, geracao ii|hoppip": {
+      "p": 3,
+      "o": 317,
+      "t": 1,
+      "q": 1797654442757
+    },
+    "pokemon, geracao ii|marill": {
+      "p": 14,
+      "o": 317,
+      "t": 1,
+      "q": 1797654442757
+    },
+    "pokemon, geracao ii|pineco": {
+      "p": 0,
+      "o": 317,
+      "t": 2,
+      "q": 1797654443198
+    },
+    "pokemon, geracao ii|raikou": {
+      "p": 13,
+      "o": 317,
+      "t": 1,
+      "q": 1797654443198
+    },
+    "pokemon, geracao ii|sentret": {
+      "p": 4,
+      "o": 317,
+      "t": 1,
+      "q": 1797654442757
+    },
+    "pokemon, geracao ii|shuckle": {
+      "p": 5,
+      "o": 317,
+      "t": 1,
+      "q": 1797654443198
+    },
+    "pokemon, geracao ii|wooper": {
+      "p": 18,
+      "o": 317,
+      "t": 1,
+      "q": 1797654443198
+    },
+    "pokemon, geracao ii|yanma": {
+      "p": 1,
+      "o": 317,
+      "t": 1,
+      "q": 1797654443198
+    },
+    "pokemon, geracao iii|feebas": {
+      "p": 5,
+      "o": 340,
+      "t": 1,
+      "q": 1797654443744
+    },
+    "pokemon, geracao iii|groudon": {
+      "p": 13,
+      "o": 340,
+      "t": 1,
+      "q": 1797654443744
+    },
+    "pokemon, geracao iii|jirachi": {
+      "p": 29,
+      "o": 340,
+      "t": 1,
+      "q": 1797654443744
+    },
+    "pokemon, geracao iii|numel": {
+      "p": 0,
+      "o": 340,
+      "t": 1,
+      "q": 1797654443744
+    },
+    "pokemon, geracao iii|ralts": {
+      "p": 20,
+      "o": 340,
+      "t": 1,
+      "q": 1797654443450
+    },
+    "pokemon, geracao iii|regice": {
+      "p": 3,
+      "o": 340,
+      "t": 2,
+      "q": 1797654443744
+    },
+    "pokemon, geracao iii|roselia": {
+      "p": 9,
+      "o": 340,
+      "t": 1,
+      "q": 1797654443450
+    },
+    "pokemon, geracao iii|snorunt": {
+      "p": 6,
+      "o": 340,
+      "t": 1,
+      "q": 1797654443744
+    },
+    "pokemon, geracao iii|volbeat": {
+      "p": 0,
+      "o": 340,
+      "t": 2,
+      "q": 1797654443450
+    },
+    "pokemon, geracao iii|wingull": {
+      "p": 1,
+      "o": 340,
+      "t": 1,
+      "q": 1797654443450
     },
     "power rangers mystic force|udonna": {
       "p": 2,
@@ -9534,6 +10260,12 @@
       "o": 101,
       "t": 81,
       "q": 1797530403707
+    },
+    "the king of fighters|benimaru nikaido": {
+      "p": 5,
+      "o": 98,
+      "t": 104,
+      "q": 1797654460985
     },
     "the king of fighters|jyazu": {
       "p": 0,
