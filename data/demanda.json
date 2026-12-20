@@ -1,7 +1,13 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19T04:37:17.225Z",
+  "updatedAt": "2026-12-20T04:07:48.354Z",
   "v2": {
+    ".hack|endrance": {
+      "p": 2,
+      "o": 44,
+      "t": 85,
+      "q": 1797660723486
+    },
     ".hack|macha": {
       "p": 2,
       "o": 47,
@@ -122,11 +128,38 @@
       "t": 74,
       "q": 1797530450757
     },
+    "a2o lite|young": {
+      "p": 10,
+      "o": 56,
+      "q": 1797739661142
+    },
+    "accel world|crimson kingbolt": {
+      "p": 1,
+      "o": 37,
+      "q": 1797714489918
+    },
+    "ace attorney|dahlia hawthorne": {
+      "p": 2,
+      "o": 95,
+      "t": 94,
+      "q": 1797655053891
+    },
     "ace attorney|ron delite": {
       "p": 3,
       "o": 99,
       "t": 84,
       "q": 1797530451374
+    },
+    "ace attorney|taurasaurus": {
+      "p": 0,
+      "o": 98,
+      "q": 1797739150093
+    },
+    "adventure time|patience st. pim": {
+      "p": 4,
+      "o": 431,
+      "t": 105,
+      "q": 1797695260017
     },
     "adventure time|tree trunks": {
       "p": 3,
@@ -403,6 +436,12 @@
       "t": 79,
       "q": 1797530452374
     },
+    "altered beast|zeus": {
+      "p": 0,
+      "o": 8,
+      "t": 59,
+      "q": 1797656418264
+    },
     "american dad!|jeff fischer": {
       "p": 2,
       "o": 17,
@@ -553,6 +592,12 @@
       "t": 43,
       "q": 1797530485007
     },
+    "arrow|connor hawke": {
+      "p": 0,
+      "o": 54,
+      "t": 52,
+      "q": 1797655053891
+    },
     "as tartarugas ninja|april o'neil": {
       "p": 2,
       "o": 51,
@@ -588,6 +633,12 @@
       "o": 16,
       "t": 96,
       "q": 1797654674862
+    },
+    "assassin's creed iii: liberation|aveline de grandpre": {
+      "p": 0,
+      "o": 15,
+      "t": 109,
+      "q": 1797714431989
     },
     "assassin's creed iii: liberation|madeleine de l'isle": {
       "p": 0,
@@ -727,6 +778,12 @@
       "t": 60,
       "q": 1797530289164
     },
+    "ator/atriz|anne hathaway": {
+      "p": 87,
+      "o": 90,
+      "t": 163,
+      "q": 1797655053891
+    },
     "avengers|chris taylor": {
       "p": 0,
       "o": 141,
@@ -810,6 +867,11 @@
       "o": 23,
       "t": 78,
       "q": 1797530487471
+    },
+    "banjo-kazooie|l.o.g.": {
+      "p": 0,
+      "o": 26,
+      "q": 1797695862483
     },
     "barakamon|sei handa": {
       "p": 5,
@@ -2733,9 +2795,9 @@
     },
     "batman|maxie zeus (maximillian zeus)": {
       "p": 0,
-      "o": 154,
-      "t": 92,
-      "q": 1797651833373
+      "o": 152,
+      "t": 94,
+      "q": 1797695255629
     },
     "batman|maxine gibson": {
       "p": 0,
@@ -3345,9 +3407,9 @@
     },
     "batman|silver st. cloud": {
       "p": 0,
-      "o": 154,
-      "t": 97,
-      "q": 1797651838447
+      "o": 152,
+      "t": 99,
+      "q": 1797695260017
     },
     "batman|silverback": {
       "p": 0,
@@ -3883,6 +3945,12 @@
       "t": 95,
       "q": 1797530489925
     },
+    "beisebol|clayton kershaw": {
+      "p": 3,
+      "o": 10,
+      "t": 105,
+      "q": 1797655053891
+    },
     "bellring shoujo heart|kozue shinonome": {
       "p": 2,
       "o": 6,
@@ -3937,6 +4005,11 @@
       "t": 104,
       "q": 1797530289164
     },
+    "blade of the immortal|anotsu kagehisa": {
+      "p": 0,
+      "o": 12,
+      "q": 1797722190471
+    },
     "blade runner|rachael": {
       "p": 9,
       "o": 49,
@@ -3948,6 +4021,16 @@
       "o": 63,
       "t": 42,
       "q": 1797654576600
+    },
+    "blasphemous|lesmes, incorrupt sacristan": {
+      "p": 2,
+      "o": 63,
+      "q": 1797695953241
+    },
+    "bleach|rangiku matsumoto": {
+      "p": 42,
+      "o": 84,
+      "q": 1797695959047
     },
     "bloons td 6|alchemist": {
       "p": 5,
@@ -3961,17 +4044,52 @@
       "t": 67,
       "q": 1797530498138
     },
+    "blue archive|plana": {
+      "p": 2,
+      "o": 52,
+      "t": 76,
+      "q": 1797660739951
+    },
     "blue reflection|kirara kuno": {
       "p": 1,
       "o": 2,
       "t": 35,
       "q": 1797530498138
     },
+    "boku no hero academia|all might": {
+      "p": 82,
+      "o": 395,
+      "t": 158,
+      "q": 1797656344570
+    },
+    "boku no hero academia|hawks": {
+      "p": 48,
+      "o": 396,
+      "t": 129,
+      "q": 1797655060830
+    },
+    "boku no hero academia|kosei tsuburaba": {
+      "p": 0,
+      "o": 100,
+      "q": 1797737363124
+    },
+    "boku no hero academia|lunch rush": {
+      "p": 2,
+      "o": 99,
+      "t": 116,
+      "q": 1797660659355
+    },
     "boku no hero academia|setsuna tokage": {
       "p": 5,
       "o": 97,
       "t": 128,
       "q": 1797654974818
+    },
+    "boku no hero academia|snatch": {
+      "p": 0,
+      "o": 100,
+      "t": 132,
+      "q": 1797714425234
     },
     "borderlands|butt stallion": {
       "p": 1,
@@ -4105,6 +4223,11 @@
       "t": 69,
       "q": 1797654576600
     },
+    "call of duty|aaron jordaniels": {
+      "p": 0,
+      "o": 36,
+      "q": 1797714495693
+    },
     "call of duty|jarrah bazley": {
       "p": 0,
       "o": 34,
@@ -4153,11 +4276,46 @@
       "t": 74,
       "q": 1797530289164
     },
+    "castle crashers|fire demon": {
+      "p": 1,
+      "o": 61,
+      "t": 102,
+      "q": 1797695571443
+    },
+    "castle crashers|hawkster": {
+      "p": 1,
+      "o": 59,
+      "t": 104,
+      "q": 1797655056772
+    },
     "castle crashers|orange knight": {
       "p": 4,
       "o": 59,
       "t": 77,
       "q": 1797530289164
+    },
+    "castle crashers|orange princess": {
+      "p": 0,
+      "o": 61,
+      "t": 78,
+      "q": 1797695505240
+    },
+    "castle crashers|pipistrello": {
+      "p": 0,
+      "o": 61,
+      "t": 89,
+      "q": 1797695575266
+    },
+    "castle crashers|yeti": {
+      "p": 0,
+      "o": 59,
+      "t": 97,
+      "q": 1797655952606
+    },
+    "chainsaw man|leech devil": {
+      "p": 1,
+      "o": 100,
+      "q": 1797739157831
     },
     "chaotic|sobtjek": {
       "p": 0,
@@ -4212,6 +4370,11 @@
       "o": 136,
       "t": 99,
       "q": 1797530498998
+    },
+    "chitose-kun wa ramune bin no naka|asuka nishino": {
+      "p": 0,
+      "o": 6,
+      "q": 1797714470589
     },
     "chobits|atashi dake no hito": {
       "p": 11,
@@ -4459,6 +4622,12 @@
       "t": 92,
       "q": 1797530501055
     },
+    "cookie run|dark cacao cookie": {
+      "p": 4,
+      "o": 68,
+      "t": 52,
+      "q": 1797714405005
+    },
     "cookie run|general jujube cookie": {
       "p": 1,
       "o": 68,
@@ -4487,6 +4656,11 @@
       "p": 0,
       "o": 25,
       "q": 1797654878516
+    },
+    "cow and chicken|dad": {
+      "p": 2,
+      "o": 24,
+      "q": 1797695725986
     },
     "creepypastas|jeff the killer": {
       "p": 25,
@@ -4518,6 +4692,18 @@
       "t": 35,
       "q": 1797530501055
     },
+    "d.e.b.s|amy bradshaw": {
+      "p": 13,
+      "o": 42,
+      "t": 49,
+      "q": 1797655053891
+    },
+    "d.gray-man|allen walker": {
+      "p": 37,
+      "o": 64,
+      "t": 125,
+      "q": 1797660734367
+    },
     "d.gray-man|barba": {
       "p": 0,
       "o": 62,
@@ -4536,6 +4722,11 @@
       "t": 117,
       "q": 1797530501055
     },
+    "dandy's world|sam mclaughlin": {
+      "p": 2,
+      "o": 17,
+      "q": 1797737768738
+    },
     "darkest dungeon|the jester": {
       "p": 12,
       "o": 87,
@@ -4548,6 +4739,39 @@
       "t": 79,
       "q": 1797654576600
     },
+    "dc|bridget jones": {
+      "p": 0,
+      "o": 100,
+      "q": 1797695772831
+    },
+    "dc|cyborg overman (heinrich henshaw)": {
+      "p": 0,
+      "o": 137,
+      "t": 89,
+      "q": 1797655053891
+    },
+    "dc|defacer (shawn tsang)": {
+      "p": 0,
+      "o": 137,
+      "t": 91,
+      "q": 1797655053891
+    },
+    "dc|hawk (holly granger)": {
+      "p": 0,
+      "o": 137,
+      "t": 100,
+      "q": 1797655054462
+    },
+    "dc|nekron (alien)": {
+      "p": 0,
+      "o": 100,
+      "q": 1797695691898
+    },
+    "dc|oblivion (kali'kak)": {
+      "p": 0,
+      "o": 100,
+      "q": 1797737754429
+    },
     "dc|the batman who laughs (bruce wayne)": {
       "p": 17,
       "o": 137,
@@ -4559,6 +4783,11 @@
       "o": 43,
       "t": 24,
       "q": 1797654466960
+    },
+    "deadman wonderland|chaplin sukegawa": {
+      "p": 0,
+      "o": 42,
+      "q": 1797722181554
     },
     "deadman wonderland|idaki hitara": {
       "p": 0,
@@ -4602,17 +4831,42 @@
       "t": 70,
       "q": 1797530501272
     },
+    "devil summoner: raidou kuzunoha vs. the soulless army|tae asakura": {
+      "p": 0,
+      "o": 24,
+      "q": 1797737352629
+    },
     "dexter's laboratory|agente honeydew": {
       "p": 0,
       "o": 46,
       "t": 76,
       "q": 1797530501272
     },
+    "dexter|angel batista": {
+      "p": 14,
+      "o": 97,
+      "q": 1797714483981
+    },
     "diablo ii|baal": {
       "p": 6,
       "o": 33,
       "t": 62,
       "q": 1797530501272
+    },
+    "diabolik lovers|karlheinz": {
+      "p": 2,
+      "o": 54,
+      "q": 1797695779698
+    },
+    "digimon|hiro amanokawa": {
+      "p": 3,
+      "o": 98,
+      "q": 1797655819211
+    },
+    "digimon|peckmon": {
+      "p": 1,
+      "o": 99,
+      "q": 1797739518975
     },
     "digimon|pulsemon": {
       "p": 2,
@@ -4739,6 +4993,12 @@
       "t": 76,
       "q": 1797532256434
     },
+    "dota 2|zeus": {
+      "p": 0,
+      "o": 51,
+      "t": 80,
+      "q": 1797656418264
+    },
     "dragon age: inquisition|abelas": {
       "p": 0,
       "o": 49,
@@ -4838,8 +5098,8 @@
     "dragon age: inquisition|hawke (f)": {
       "p": 2,
       "o": 49,
-      "t": 83,
-      "q": 1797651753829
+      "t": 84,
+      "q": 1797655054463
     },
     "dragon age: inquisition|hawke (m)": {
       "p": 3,
@@ -5048,8 +5308,8 @@
     "dragon age|bethany hawke": {
       "p": 2,
       "o": 47,
-      "t": 85,
-      "q": 1797651748120
+      "t": 86,
+      "q": 1797655053891
     },
     "dragon age|bhelen aeducan": {
       "p": 0,
@@ -5084,8 +5344,8 @@
     "dragon age|carver hawke": {
       "p": 0,
       "o": 47,
-      "t": 90,
-      "q": 1797651753471
+      "t": 91,
+      "q": 1797655053891
     },
     "dragon age|cedric maquette": {
       "p": 1,
@@ -5270,8 +5530,8 @@
     "dragon age|regalyan d'marcall": {
       "p": 0,
       "o": 47,
-      "t": 71,
-      "q": 1797651754543
+      "t": 70,
+      "q": 1797655926596
     },
     "dragon age|rook": {
       "p": 1,
@@ -5453,6 +5713,12 @@
       "t": 102,
       "q": 1797530502600
     },
+    "dragon ball super|rozie": {
+      "p": 0,
+      "o": 100,
+      "t": 126,
+      "q": 1797660750283
+    },
     "ducktales|mrs. beakley": {
       "p": 1,
       "o": 30,
@@ -5482,6 +5748,11 @@
       "t": 117,
       "q": 1797530502600
     },
+    "dungeon ni deai o motomeru no wa machigatteiru darou ka|tiona hiryute": {
+      "p": 5,
+      "o": 95,
+      "q": 1797737372581
+    },
     "dungeon odyssey|yoonhui": {
       "p": 2,
       "o": 21,
@@ -5493,6 +5764,12 @@
       "o": 120,
       "t": 126,
       "q": 1797530502600
+    },
+    "e-sports|zeus": {
+      "p": 11,
+      "o": 114,
+      "t": 72,
+      "q": 1797695255630
     },
     "elfen lied|arakawa": {
       "p": 3,
@@ -5572,6 +5849,12 @@
       "t": 48,
       "q": 1797530289791
     },
+    "epic seven|moon bunny dominiel": {
+      "p": 0,
+      "o": 28,
+      "t": 65,
+      "q": 1797660780469
+    },
     "epic seven|urban shadow choux": {
       "p": 0,
       "o": 28,
@@ -5583,6 +5866,12 @@
       "o": 130,
       "t": 48,
       "q": 1797530503910
+    },
+    "epic: the musical|zeus": {
+      "p": 11,
+      "o": 137,
+      "t": 60,
+      "q": 1797695255630
     },
     "erased|spice": {
       "p": 1,
@@ -5644,11 +5933,33 @@
       "t": 106,
       "q": 1797530506227
     },
+    "fantastic four|darkhawk (chris powell)": {
+      "p": 0,
+      "o": 124,
+      "t": 92,
+      "q": 1797655053891
+    },
     "fantastic four|luna maximoff": {
       "p": 1,
       "o": 134,
       "t": 100,
       "q": 1797530506227
+    },
+    "fast and furious|deckard shaw": {
+      "p": 0,
+      "o": 117,
+      "t": 116,
+      "q": 1797655053891
+    },
+    "fate/grand order|christopher columbus": {
+      "p": 0,
+      "o": 100,
+      "q": 1797739453615
+    },
+    "fate/grand order|fujiwara no michinaga": {
+      "p": 0,
+      "o": 100,
+      "q": 1797695685307
     },
     "fate/grand order|geronimo": {
       "p": 0,
@@ -5674,6 +5985,12 @@
       "t": 84,
       "q": 1797530506277
     },
+    "fate/grand order|zeus": {
+      "p": 0,
+      "o": 169,
+      "t": 113,
+      "q": 1797695255630
+    },
     "fate/prototype|arthur pendragon": {
       "p": 7,
       "o": 137,
@@ -5686,6 +6003,11 @@
       "t": 110,
       "q": 1797530506277
     },
+    "final fantasy brave exvius|rain": {
+      "p": 3,
+      "o": 24,
+      "q": 1797737785392
+    },
     "final fantasy iii|luneth": {
       "p": 2,
       "o": 37,
@@ -5697,6 +6019,11 @@
       "o": 53,
       "t": 85,
       "q": 1797530506345
+    },
+    "final fantasy xiv|alianne vellegrance": {
+      "p": 0,
+      "o": 100,
+      "q": 1797695676134
     },
     "final fantasy xiv|jullus pyr norbanus": {
       "p": 0,
@@ -5831,16 +6158,16 @@
       "q": 1797555900600
     },
     "full moon wo sagashite|meroko yui": {
-      "p": 5,
+      "p": 3,
       "o": 18,
       "t": 78,
-      "q": 1797555900600
+      "q": 1797739174949
     },
     "full moon wo sagashite|mitsuki kouyama": {
       "p": 4,
-      "o": 18,
-      "t": 69,
-      "q": 1797555900600
+      "o": 19,
+      "t": 70,
+      "q": 1797660755570
     },
     "full moon wo sagashite|takuto kira": {
       "p": 5,
@@ -5985,11 +6312,22 @@
       "t": 55,
       "q": 1797654674862
     },
+    "girls und panzer|jungorou akiyama": {
+      "p": 0,
+      "o": 16,
+      "q": 1797695668056
+    },
     "god of war|pandora's guardian": {
       "p": 0,
       "o": 136,
       "t": 96,
       "q": 1797530508312
+    },
+    "god of war|zeus": {
+      "p": 5,
+      "o": 140,
+      "t": 120,
+      "q": 1797695255630
     },
     "goddess of victory: nikke|folkwang": {
       "p": 0,
@@ -6000,8 +6338,13 @@
     "goddess of victory: nikke|leona": {
       "p": 3,
       "o": 98,
-      "t": 71,
-      "q": 1797532263297
+      "t": 81,
+      "q": 1797660759933
+    },
+    "goddess of victory: nikke|only one": {
+      "p": 0,
+      "o": 100,
+      "q": 1797739611868
     },
     "goddess of victory: nikke|snow crane": {
       "p": 1,
@@ -6051,6 +6394,12 @@
       "t": 61,
       "q": 1797530475813
     },
+    "grand theft auto: san andreas|ryder": {
+      "p": 5,
+      "o": 97,
+      "t": 80,
+      "q": 1797718531546
+    },
     "great pretender|dorothy": {
       "p": 1,
       "o": 33,
@@ -6068,6 +6417,12 @@
       "o": 33,
       "t": 91,
       "q": 1797530508628
+    },
+    "green arrow|green arrow (connor hawke)": {
+      "p": 0,
+      "o": 99,
+      "t": 75,
+      "q": 1797655054462
     },
     "green day|tre cool": {
       "p": 7,
@@ -6141,6 +6496,12 @@
       "t": 25,
       "q": 1797530514007
     },
+    "hades|zeus": {
+      "p": 3,
+      "o": 271,
+      "t": 121,
+      "q": 1797695255630
+    },
     "hadestown|hermes": {
       "p": 6,
       "o": 45,
@@ -6151,6 +6512,12 @@
       "o": 24,
       "t": 52,
       "q": 1797530514007
+    },
+    "hajime no ippo|bryan hawk": {
+      "p": 2,
+      "o": 91,
+      "t": 128,
+      "q": 1797655053891
     },
     "hajime no ippo|miyata senior": {
       "p": 2,
@@ -6194,6 +6561,12 @@
       "t": 98,
       "q": 1797530514007
     },
+    "hazbin hotel|st. peter": {
+      "p": 0,
+      "o": 142,
+      "t": 103,
+      "q": 1797695260017
+    },
     "heartsteel|kayn live my life": {
       "p": 14,
       "o": 75,
@@ -6211,6 +6584,12 @@
       "o": 114,
       "t": 79,
       "q": 1797530514007
+    },
+    "hercules|zeus": {
+      "p": 3,
+      "o": 81,
+      "t": 124,
+      "q": 1797695255630
     },
     "heroes|claire bennet": {
       "p": 3,
@@ -6440,6 +6819,11 @@
       "t": 96,
       "q": 1797530515570
     },
+    "hunter × hunter|buhara": {
+      "p": 0,
+      "o": 1,
+      "q": 1797737522059
+    },
     "i have no mouth, and i must scream|nimdok": {
       "p": 1,
       "o": 46,
@@ -6554,17 +6938,33 @@
       "t": 93,
       "q": 1797530516932
     },
+    "iron man|aldrich killian": {
+      "p": 1,
+      "o": 100,
+      "q": 1797655807016
+    },
     "isekai ojisan|elf": {
       "p": 2,
       "o": 24,
       "t": 47,
       "q": 1797530516932
     },
+    "isekai wa smartphone to tomo ni.|francesca": {
+      "p": 0,
+      "o": 12,
+      "q": 1797737340501
+    },
     "iz*one|nako (iz*one)": {
       "p": 8,
       "o": 47,
       "t": 111,
       "q": 1797530516932
+    },
+    "jersey devil|jersey devil": {
+      "p": 2,
+      "o": 3,
+      "t": 12,
+      "q": 1797660647801
     },
     "jidou hanbaiki ni umarekawatta ore wa meikyuu wo samayou|boxxo": {
       "p": 0,
@@ -6596,22 +6996,51 @@
       "t": 110,
       "q": 1797530516971
     },
+    "jojo's bizarre adventure: jojolion|blue hawaii": {
+      "p": 0,
+      "o": 314,
+      "t": 114,
+      "q": 1797655053891
+    },
     "jojo's bizarre adventure: jojolion|urban guerilla": {
       "p": 0,
       "o": 316,
       "t": 108,
       "q": 1797651726383
     },
+    "jojo's bizarre adventure: stardust crusaders|oingo": {
+      "p": 1,
+      "o": 99,
+      "q": 1797695786289
+    },
+    "jojo's bizarre adventure: steel ball run|pork pie hat kid": {
+      "p": 5,
+      "o": 100,
+      "q": 1797695802136
+    },
     "jujutsu kaisen|inventory curse": {
       "p": 8,
-      "o": 1695,
+      "o": 1691,
       "t": 160,
-      "q": 1797654581219
+      "q": 1797656337709
     },
     "junji ito's works|tomie": {
-      "p": 65,
-      "o": 64,
-      "q": 1797655017777
+      "p": 66,
+      "o": 63,
+      "t": 131,
+      "q": 1797695233005
+    },
+    "justice league|blackhawk (janos prohaska)": {
+      "p": 0,
+      "o": 125,
+      "t": 98,
+      "q": 1797655053891
+    },
+    "justice league|hawk (hank hall)": {
+      "p": 0,
+      "o": 125,
+      "t": 105,
+      "q": 1797655054462
     },
     "justice league|max mercury": {
       "p": 0,
@@ -6799,6 +7228,11 @@
       "t": 46,
       "q": 1797530518522
     },
+    "kara no kyoukai: the garden of sinners|daisuke akimi": {
+      "p": 1,
+      "o": 23,
+      "q": 1797655814137
+    },
     "kareshi kanojo no jijou|aya sawada": {
       "p": 0,
       "o": 4,
@@ -6852,6 +7286,11 @@
       "o": 33,
       "t": 25,
       "q": 1797555938142
+    },
+    "kekkai sensen|femt": {
+      "p": 1,
+      "o": 43,
+      "q": 1797739620004
     },
     "kekkai sensen|gilbert f. altstein": {
       "p": 1,
@@ -6937,6 +7376,11 @@
       "t": 127,
       "q": 1797530292759
     },
+    "kingdom hearts|skoll": {
+      "p": 0,
+      "o": 100,
+      "q": 1797695840160
+    },
     "kingdom|ei sei": {
       "p": 5,
       "o": 41,
@@ -6979,6 +7423,12 @@
       "t": 91,
       "q": 1797651614404
     },
+    "kirby|biblio": {
+      "p": 0,
+      "o": 74,
+      "t": 97,
+      "q": 1797660896072
+    },
     "kirby|boxy": {
       "p": 0,
       "o": 78,
@@ -7003,11 +7453,23 @@
       "t": 101,
       "q": 1797532263297
     },
+    "kirby|coily rattler": {
+      "p": 0,
+      "o": 75,
+      "t": 120,
+      "q": 1797656310391
+    },
     "kirby|computer virus": {
       "p": 0,
       "o": 78,
       "t": 82,
       "q": 1797530518640
+    },
+    "kirby|dekakusan": {
+      "p": 0,
+      "o": 74,
+      "t": 76,
+      "q": 1797695578991
     },
     "kirby|dis walney": {
       "p": 0,
@@ -7063,6 +7525,12 @@
       "t": 91,
       "q": 1797654460987
     },
+    "kirby|kung-fu lee": {
+      "p": 0,
+      "o": 74,
+      "t": 97,
+      "q": 1797660891333
+    },
     "kirby|lalala": {
       "p": 0,
       "o": 81,
@@ -7099,6 +7567,12 @@
       "t": 78,
       "q": 1797530399785
     },
+    "kirby|papi": {
+      "p": 1,
+      "o": 75,
+      "t": 77,
+      "q": 1797655948659
+    },
     "kirby|president haltmann": {
       "p": 0,
       "o": 78,
@@ -7134,6 +7608,12 @@
       "o": 78,
       "t": 83,
       "q": 1797530518688
+    },
+    "kirby|shepherd": {
+      "p": 0,
+      "o": 75,
+      "t": 107,
+      "q": 1797656306827
     },
     "kirby|sir lancelot": {
       "p": 0,
@@ -7183,6 +7663,12 @@
       "t": 102,
       "q": 1797555944982
     },
+    "komi-san wa, comyushou desu.|shujou susumi": {
+      "p": 1,
+      "o": 75,
+      "t": 106,
+      "q": 1797660745354
+    },
     "konjiki no gash bell!!|sugino": {
       "p": 3,
       "o": 89,
@@ -7218,6 +7704,11 @@
       "o": 75,
       "t": 102,
       "q": 1797530519015
+    },
+    "league of legends|orianna": {
+      "p": 11,
+      "o": 96,
+      "q": 1797737740982
     },
     "left 4 dead|witch": {
       "p": 5,
@@ -7349,6 +7840,12 @@
       "o": 52,
       "q": 1797654941750
     },
+    "log horizon|chun lu": {
+      "p": 0,
+      "o": 50,
+      "t": 130,
+      "q": 1797660790120
+    },
     "look outside|rat champion": {
       "p": 0,
       "o": 34,
@@ -7372,6 +7869,12 @@
       "o": 63,
       "t": 93,
       "q": 1797530521490
+    },
+    "lost|eloise hawking": {
+      "p": 0,
+      "o": 51,
+      "t": 98,
+      "q": 1797655054462
     },
     "lout of count's family|gilbert chetter": {
       "p": 0,
@@ -7511,6 +8014,12 @@
       "t": 102,
       "q": 1797530521906
     },
+    "lv2 kara cheat datta moto yuusha kouho no mattari isekai life|balirossa": {
+      "p": 0,
+      "o": 21,
+      "t": 86,
+      "q": 1797714428814
+    },
     "lycoris recoil|kurumi": {
       "p": 9,
       "o": 50,
@@ -7595,11 +8104,27 @@
       "t": 73,
       "q": 1797530529533
     },
+    "maplestory|adele": {
+      "p": 0,
+      "o": 23,
+      "q": 1797739139966
+    },
+    "maplestory|chase": {
+      "p": 1,
+      "o": 26,
+      "q": 1797695791498
+    },
     "marvel|colonel america (trenton craft)": {
       "p": 0,
       "o": 186,
       "t": 93,
       "q": 1797532263352
+    },
+    "marvel|darkhawk (connor young)": {
+      "p": 0,
+      "o": 177,
+      "t": 89,
+      "q": 1797655053891
     },
     "marvel|digit (gan ayerson)": {
       "p": 0,
@@ -7684,6 +8209,11 @@
       "t": 91,
       "q": 1797530400773
     },
+    "mega man|pharaoh man": {
+      "p": 0,
+      "o": 85,
+      "q": 1797714506870
+    },
     "metal gear|scott dolph": {
       "p": 0,
       "o": 131,
@@ -7701,6 +8231,12 @@
       "o": 134,
       "t": 78,
       "q": 1797530400773
+    },
+    "mitologia grega|zeus": {
+      "p": 16,
+      "o": 221,
+      "t": 89,
+      "q": 1797695255630
     },
     "moana|maui": {
       "p": 2,
@@ -7828,11 +8364,33 @@
       "t": 14,
       "q": 1797530530255
     },
+    "my singing monsters|rhysmuth": {
+      "p": 0,
+      "o": 27,
+      "q": 1797714475930
+    },
+    "my wife and kids|kady kyle": {
+      "p": 4,
+      "o": 62,
+      "q": 1797739509652
+    },
     "mysims|goth boy": {
       "p": 0,
       "o": 6,
       "t": 57,
       "q": 1797530530255
+    },
+    "nanatsu no taizai|hawk": {
+      "p": 6,
+      "o": 204,
+      "t": 151,
+      "q": 1797655054462
+    },
+    "nanatsu no taizai|hawk mama": {
+      "p": 3,
+      "o": 204,
+      "t": 119,
+      "q": 1797655054462
     },
     "nanatsu no taizai|rosa": {
       "p": 0,
@@ -7855,8 +8413,8 @@
     "naruto shippuden|sasuke uchiha": {
       "p": 199,
       "o": 1230,
-      "t": 202,
-      "q": 1797654681849
+      "t": 203,
+      "q": 1797655050636
     },
     "naruto shippuden|shukaku": {
       "p": 19,
@@ -7872,9 +8430,9 @@
     },
     "naruto|sasuke uchiha": {
       "p": 94,
-      "o": 401,
+      "o": 400,
       "t": 142,
-      "q": 1797654676831
+      "q": 1797655050636
     },
     "natacao|leon marchand": {
       "p": 1,
@@ -7925,10 +8483,10 @@
       "q": 1797530530410
     },
     "nickelback|chad kroeger": {
-      "p": 5,
-      "o": 21,
-      "t": 98,
-      "q": 1797530530410
+      "p": 4,
+      "o": 19,
+      "t": 115,
+      "q": 1797660922348
     },
     "niea under 7|mayuko chigasaki": {
       "p": 1,
@@ -8121,6 +8679,12 @@
       "t": 100,
       "q": 1797530402440
     },
+    "one piece: a serie|dracule mihawk": {
+      "p": 2,
+      "o": 101,
+      "t": 105,
+      "q": 1797655054462
+    },
     "one piece: a serie|kuina": {
       "p": 0,
       "o": 103,
@@ -8138,6 +8702,12 @@
       "o": 103,
       "t": 96,
       "q": 1797530402440
+    },
+    "one piece|basil hawkins": {
+      "p": 11,
+      "o": 1216,
+      "t": 149,
+      "q": 1797655053891
     },
     "one piece|batman": {
       "p": 4,
@@ -8192,6 +8762,12 @@
       "o": 1217,
       "t": 147,
       "q": 1797654460986
+    },
+    "one piece|dracule mihawk": {
+      "p": 74,
+      "o": 1216,
+      "t": 185,
+      "q": 1797655054462
     },
     "one piece|drip": {
       "p": 1,
@@ -8582,6 +9158,42 @@
       "t": 152,
       "q": 1797654466466
     },
+    "one piece|st. donquixote mjosgard": {
+      "p": 1,
+      "o": 1198,
+      "t": 122,
+      "q": 1797695260017
+    },
+    "one piece|st. ethanbaron v. nusjuro": {
+      "p": 4,
+      "o": 1198,
+      "t": 149,
+      "q": 1797695264991
+    },
+    "one piece|st. manmayer gunko": {
+      "p": 20,
+      "o": 1198,
+      "t": 152,
+      "q": 1797695260017
+    },
+    "one piece|st. manmayer gurou": {
+      "p": 1,
+      "o": 1198,
+      "t": 134,
+      "q": 1797695260017
+    },
+    "one piece|st. shepherd ju peter": {
+      "p": 3,
+      "o": 1198,
+      "t": 147,
+      "q": 1797695270850
+    },
+    "one piece|st. shepherd sommers": {
+      "p": 4,
+      "o": 1198,
+      "t": 162,
+      "q": 1797695260017
+    },
     "one piece|stronger": {
       "p": 2,
       "o": 1217,
@@ -8629,6 +9241,11 @@
       "o": 1261,
       "t": 137,
       "q": 1797530402440
+    },
+    "one piece|tsuru": {
+      "p": 3,
+      "o": 99,
+      "q": 1797737721591
     },
     "one piece|tyrannosaurus": {
       "p": 4,
@@ -8679,10 +9296,10 @@
       "q": 1797654466960
     },
     "one piece|zeus": {
-      "p": 4,
-      "o": 1217,
-      "t": 137,
-      "q": 1797654466960
+      "p": 3,
+      "o": 1198,
+      "t": 139,
+      "q": 1797695255630
     },
     "one piece|zunesha": {
       "p": 10,
@@ -8720,6 +9337,18 @@
       "t": 89,
       "q": 1797530531386
     },
+    "outlander|comte st. germain": {
+      "p": 1,
+      "o": 37,
+      "t": 117,
+      "q": 1797695260017
+    },
+    "overlord|cocytus": {
+      "p": 12,
+      "o": 98,
+      "t": 115,
+      "q": 1797660709896
+    },
     "overlord|edstrom": {
       "p": 2,
       "o": 227,
@@ -8737,6 +9366,12 @@
       "o": 19,
       "t": 85,
       "q": 1797530531386
+    },
+    "paladins|talus": {
+      "p": 1,
+      "o": 40,
+      "t": 62,
+      "q": 1797660713720
     },
     "pantheon|elaine rivera": {
       "p": 0,
@@ -8756,6 +9391,12 @@
       "t": 117,
       "q": 1797530531425
     },
+    "percy jackson and the olympians|zeus": {
+      "p": 5,
+      "o": 266,
+      "t": 114,
+      "q": 1797695255630
+    },
     "perfume|kashiyuka": {
       "p": 4,
       "o": 23,
@@ -8767,6 +9408,12 @@
       "o": 314,
       "t": 91,
       "q": 1797530475813
+    },
+    "persona q: shadow of the labyrinth|zeus": {
+      "p": 0,
+      "o": 163,
+      "t": 107,
+      "q": 1797695255630
     },
     "ping pong the animation|wenge kong": {
       "p": 4,
@@ -8977,6 +9624,12 @@
       "t": 1,
       "q": 1797654441294
     },
+    "pokemon, geracao i|staryu": {
+      "p": 4,
+      "o": 1347,
+      "t": 128,
+      "q": 1797695259101
+    },
     "pokemon, geracao i|weedle": {
       "p": 6,
       "o": 1365,
@@ -9049,6 +9702,12 @@
       "t": 1,
       "q": 1797654443198
     },
+    "pokemon, geracao ii|stantler": {
+      "p": 1,
+      "o": 318,
+      "t": 124,
+      "q": 1797695259101
+    },
     "pokemon, geracao ii|wooper": {
       "p": 18,
       "o": 317,
@@ -9078,6 +9737,11 @@
       "o": 340,
       "t": 1,
       "q": 1797654443744
+    },
+    "pokemon, geracao iii|minun": {
+      "p": 9,
+      "o": 93,
+      "q": 1797695671848
     },
     "pokemon, geracao iii|numel": {
       "p": 0,
@@ -9120,6 +9784,66 @@
       "o": 340,
       "t": 1,
       "q": 1797654443450
+    },
+    "pokemon, geracao iv|starly": {
+      "p": 1,
+      "o": 302,
+      "t": 123,
+      "q": 1797695259101
+    },
+    "pokemon, geracao iv|stunky": {
+      "p": 0,
+      "o": 302,
+      "t": 127,
+      "q": 1797695259101
+    },
+    "pokemon, geracao v|oshawott": {
+      "p": 24,
+      "o": 274,
+      "t": 124,
+      "q": 1797655053890
+    },
+    "pokemon, geracao v|stunfisk": {
+      "p": 0,
+      "o": 274,
+      "t": 135,
+      "q": 1797695259101
+    },
+    "pokemon, geracao v|zekrom": {
+      "p": 24,
+      "o": 274,
+      "t": 133,
+      "q": 1797656417604
+    },
+    "pokemon, geracao vi|hawlucha": {
+      "p": 4,
+      "o": 254,
+      "t": 119,
+      "q": 1797655053891
+    },
+    "pokemon, geracao vii|stakataka": {
+      "p": 2,
+      "o": 158,
+      "t": 113,
+      "q": 1797695259101
+    },
+    "pokemon, geracao vii|stufful": {
+      "p": 4,
+      "o": 158,
+      "t": 111,
+      "q": 1797695259101
+    },
+    "pokemon, geracao vii|zeraora": {
+      "p": 9,
+      "o": 157,
+      "t": 115,
+      "q": 1797656417604
+    },
+    "pokemon, geracao viii|stonjourner": {
+      "p": 2,
+      "o": 135,
+      "t": 104,
+      "q": 1797695259101
     },
     "power rangers mystic force|udonna": {
       "p": 2,
@@ -9174,6 +9898,12 @@
       "o": 71,
       "t": 101,
       "q": 1797530532557
+    },
+    "pretty soldier sailor moon|hawk's eye": {
+      "p": 2,
+      "o": 195,
+      "t": 144,
+      "q": 1797655054463
     },
     "princess connect! re:dive|chloe": {
       "p": 0,
@@ -9295,6 +10025,18 @@
       "t": 38,
       "q": 1797651726383
     },
+    "ragnarok|flamel emure": {
+      "p": 2,
+      "o": 100,
+      "t": 82,
+      "q": 1797660879595
+    },
+    "ranma ½|madame st. paul": {
+      "p": 1,
+      "o": 88,
+      "t": 105,
+      "q": 1797695260017
+    },
     "ranma ½|saffron": {
       "p": 1,
       "o": 84,
@@ -9307,6 +10049,11 @@
       "t": 111,
       "q": 1797654676831
     },
+    "ranma ½|temari": {
+      "p": 2,
+      "o": 87,
+      "q": 1797739602750
+    },
     "reacher|110º unidade de investigadores especiais": {
       "p": 3,
       "o": 31,
@@ -9318,6 +10065,12 @@
       "o": 70,
       "t": 96,
       "q": 1797530402440
+    },
+    "record of ragnarok|zeus": {
+      "p": 4,
+      "o": 165,
+      "t": 110,
+      "q": 1797695255630
     },
     "reverse:1999|necrologist": {
       "p": 0,
@@ -9468,6 +10221,11 @@
       "o": 36,
       "t": 71,
       "q": 1797530533795
+    },
+    "rune factory|bianca de sainte-coquille": {
+      "p": 2,
+      "o": 19,
+      "q": 1797655851104
     },
     "rune factory|oswald": {
       "p": 0,
@@ -9637,6 +10395,11 @@
       "t": 96,
       "q": 1797530533995
     },
+    "scooby-doo|chocolate technicolor phantom": {
+      "p": 1,
+      "o": 84,
+      "q": 1797695970793
+    },
     "scooby-doo|luna": {
       "p": 9,
       "o": 85,
@@ -9665,6 +10428,11 @@
       "o": 13,
       "t": 35,
       "q": 1797530534011
+    },
+    "senua's saga|zynbel": {
+      "p": 1,
+      "o": 16,
+      "q": 1797739646141
     },
     "serial experiments lain|chisa yomoda": {
       "p": 5,
@@ -9732,6 +10500,18 @@
       "t": 94,
       "q": 1797530534248
     },
+    "sex and the city|aidan shaw": {
+      "p": 11,
+      "o": 87,
+      "t": 100,
+      "q": 1797655053891
+    },
+    "sex and the city|carrie bradshaw": {
+      "p": 26,
+      "o": 87,
+      "t": 121,
+      "q": 1797655053891
+    },
     "shakugan no shana|bel peol": {
       "p": 0,
       "o": 12,
@@ -9767,6 +10547,11 @@
       "o": 62,
       "t": 92,
       "q": 1797530534248
+    },
+    "shin megami tensei: strange journey|shekinah": {
+      "p": 0,
+      "o": 60,
+      "q": 1797714500339
     },
     "shingeki no kyojin|beane": {
       "p": 6,
@@ -9833,6 +10618,11 @@
       "o": 162,
       "t": 100,
       "q": 1797530534770
+    },
+    "solitary lady|hillis inoaden": {
+      "p": 4,
+      "o": 15,
+      "q": 1797739447674
     },
     "solo|50 cent": {
       "p": 53,
@@ -10031,6 +10821,11 @@
       "o": 0,
       "q": 1797654610144
     },
+    "solo|vaundy": {
+      "p": 5,
+      "o": 0,
+      "q": 1797695857799
+    },
     "solo|virgingod*": {
       "p": 10,
       "o": 0,
@@ -10042,6 +10837,18 @@
       "o": 0,
       "t": 98,
       "q": 1797530535075
+    },
+    "sonic the hedgehog (quadrinhos)|geoffrey st. john": {
+      "p": 0,
+      "o": 33,
+      "t": 89,
+      "q": 1797695260017
+    },
+    "sonic the hedgehog (quadrinhos)|jeffrey st. croix": {
+      "p": 0,
+      "o": 33,
+      "t": 109,
+      "q": 1797695260017
     },
     "sonic the hedgehog|chao": {
       "p": 16,
@@ -10115,6 +10922,12 @@
       "t": 88,
       "q": 1797530535628
     },
+    "spongebob squarepants|zeus the guitar lord": {
+      "p": 0,
+      "o": 211,
+      "t": 104,
+      "q": 1797695255630
+    },
     "star fox|andrew oikonny": {
       "p": 0,
       "o": 16,
@@ -10126,6 +10939,30 @@
       "o": 87,
       "t": 91,
       "q": 1797654647107
+    },
+    "star wars  (animated series)|99": {
+      "p": 2,
+      "o": 48,
+      "t": 93,
+      "q": 1797695259102
+    },
+    "star wars  (animated series)|99-99": {
+      "p": 0,
+      "o": 48,
+      "t": 87,
+      "q": 1797695259102
+    },
+    "star wars  (animated series)|ap-5": {
+      "p": 0,
+      "o": 48,
+      "t": 95,
+      "q": 1797695259102
+    },
+    "star wars  (animated series)|azi-3": {
+      "p": 0,
+      "o": 48,
+      "t": 96,
+      "q": 1797695259102
     },
     "star wars  (animated series)|echo": {
       "p": 1,
@@ -10151,6 +10988,48 @@
       "t": 86,
       "q": 1797530535628
     },
+    "star wars (hq)|0-0-0": {
+      "p": 2,
+      "o": 23,
+      "t": 87,
+      "q": 1797695259101
+    },
+    "star wars (original trilogy)|2-1b": {
+      "p": 1,
+      "o": 136,
+      "t": 104,
+      "q": 1797695259102
+    },
+    "star wars (original trilogy)|4-lom": {
+      "p": 1,
+      "o": 136,
+      "t": 112,
+      "q": 1797695259102
+    },
+    "star wars (original trilogy)|5d6-ra-7": {
+      "p": 1,
+      "o": 136,
+      "t": 107,
+      "q": 1797695259102
+    },
+    "star wars (original trilogy)|8d8": {
+      "p": 1,
+      "o": 136,
+      "t": 111,
+      "q": 1797695259102
+    },
+    "star wars (original trilogy)|av-6r7": {
+      "p": 1,
+      "o": 136,
+      "t": 113,
+      "q": 1797695259102
+    },
+    "star wars (sequel trilogy)|ad-4m": {
+      "p": 0,
+      "o": 63,
+      "t": 112,
+      "q": 1797695259102
+    },
     "star wars (sequel trilogy)|edrison peavey": {
       "p": 0,
       "o": 65,
@@ -10168,6 +11047,29 @@
       "o": 11,
       "t": 83,
       "q": 1797530402724
+    },
+    "star wars: squadrons|shen": {
+      "p": 0,
+      "o": 2,
+      "q": 1797714511863
+    },
+    "star wars: the book of boba fett|8d8": {
+      "p": 1,
+      "o": 10,
+      "t": 102,
+      "q": 1797695259102
+    },
+    "star wars: the old republic|2v-r8": {
+      "p": 0,
+      "o": 12,
+      "t": 80,
+      "q": 1797695259102
+    },
+    "star wars: the old republic|aries": {
+      "p": 0,
+      "o": 12,
+      "t": 78,
+      "q": 1797695259102
     },
     "star wars: the old republic|darth decimus": {
       "p": 0,
@@ -10199,11 +11101,29 @@
       "t": 89,
       "q": 1797530535628
     },
+    "star wars: zero company|hawks": {
+      "p": 1,
+      "o": 9,
+      "t": 93,
+      "q": 1797655056772
+    },
+    "steins;gate|4°c": {
+      "p": 0,
+      "o": 158,
+      "t": 75,
+      "q": 1797695259102
+    },
     "steins;gate|yuki amane": {
       "p": 3,
       "o": 157,
       "t": 82,
       "q": 1797530535628
+    },
+    "street fighter|a.k.i.": {
+      "p": 7,
+      "o": 123,
+      "t": 69,
+      "q": 1797695259102
     },
     "street fighter|abel": {
       "p": 0,
@@ -10253,6 +11173,11 @@
       "t": 90,
       "q": 1797530535628
     },
+    "super mario|gerspard": {
+      "p": 0,
+      "o": 78,
+      "q": 1797655846044
+    },
     "super mario|indiana joe": {
       "p": 0,
       "o": 78,
@@ -10282,6 +11207,11 @@
       "t": 95,
       "q": 1797530535694
     },
+    "super mario|monstermama": {
+      "p": 0,
+      "o": 79,
+      "q": 1797739459070
+    },
     "super mario|nomadimouse": {
       "p": 0,
       "o": 83,
@@ -10306,6 +11236,11 @@
       "t": 87,
       "q": 1797530535849
     },
+    "super mario|spiny": {
+      "p": 1,
+      "o": 78,
+      "q": 1797655862174
+    },
     "super mario|the koopa paratroopa trio": {
       "p": 0,
       "o": 78,
@@ -10322,6 +11257,18 @@
       "o": 79,
       "t": 101,
       "q": 1797651726383
+    },
+    "super-heroi: o filme|dr. hawking": {
+      "p": 0,
+      "o": 37,
+      "t": 108,
+      "q": 1797655054462
+    },
+    "superman|cyborg superman (hank henshaw)": {
+      "p": 1,
+      "o": 110,
+      "t": 119,
+      "q": 1797655053891
     },
     "survival story of a sword king in a fantasy world|leslie": {
       "p": 1,
@@ -10437,6 +11384,12 @@
       "t": 82,
       "q": 1797530402724
     },
+    "tales of|ines lorenzen": {
+      "p": 1,
+      "o": 24,
+      "t": 93,
+      "q": 1797660719638
+    },
     "tales of|senel coolidge": {
       "p": 0,
       "o": 25,
@@ -10454,6 +11407,17 @@
       "o": 32,
       "t": 89,
       "q": 1797530536140
+    },
+    "tekken|miguel caballero rojo": {
+      "p": 2,
+      "o": 94,
+      "t": 103,
+      "q": 1797656340966
+    },
+    "tenmaku no jaadugar|ogedei": {
+      "p": 2,
+      "o": 24,
+      "q": 1797655843361
     },
     "tensei shitara slime datta ken|gobta": {
       "p": 8,
@@ -10533,6 +11497,16 @@
       "t": 106,
       "q": 1797651840175
     },
+    "the beginning after the end|kezess indrath": {
+      "p": 4,
+      "o": 100,
+      "q": 1797737380219
+    },
+    "the beginning after the end|lyra dreide": {
+      "p": 2,
+      "o": 100,
+      "q": 1797739655965
+    },
     "the binding of isaac|lazarus": {
       "p": 2,
       "o": 130,
@@ -10550,6 +11524,12 @@
       "o": 21,
       "t": 117,
       "q": 1797530536727
+    },
+    "the flash|cobalt blue (malcolm thawne)": {
+      "p": 2,
+      "o": 104,
+      "t": 125,
+      "q": 1797655053891
     },
     "the flash|doctor alchemy (albert desmond)": {
       "p": 0,
@@ -10635,6 +11615,11 @@
       "t": 92,
       "q": 1797530536727
     },
+    "the legend of heroes|sigmund orlando": {
+      "p": 1,
+      "o": 19,
+      "q": 1797739164595
+    },
     "the legend of zelda|eye slug": {
       "p": 0,
       "o": 240,
@@ -10647,11 +11632,21 @@
       "t": 96,
       "q": 1797530536727
     },
+    "the legend of zelda|queen rutela": {
+      "p": 2,
+      "o": 98,
+      "q": 1797739640717
+    },
     "the legend of zelda|saburo": {
       "p": 1,
       "o": 240,
       "t": 95,
       "q": 1797530536727
+    },
+    "the legendary hero is an academy honors student|runia el lunda": {
+      "p": 1,
+      "o": 15,
+      "q": 1797695738186
     },
     "the lego movie|batman": {
       "p": 19,
@@ -10719,6 +11714,12 @@
       "t": 100,
       "q": 1797530403707
     },
+    "the seven husbands of evelyn hugo|celia st. james": {
+      "p": 26,
+      "o": 59,
+      "t": 32,
+      "q": 1797695260017
+    },
     "the simpsons|dr. nick": {
       "p": 3,
       "o": 125,
@@ -10767,6 +11768,12 @@
       "t": 133,
       "q": 1797651726383
     },
+    "the walking dead: the telltale definitive series|brenda st. john": {
+      "p": 1,
+      "o": 36,
+      "t": 76,
+      "q": 1797695260017
+    },
     "the walking dead: the telltale definitive series|gill": {
       "p": 1,
       "o": 36,
@@ -10789,6 +11796,12 @@
       "o": 45,
       "t": 76,
       "q": 1797530403707
+    },
+    "thor|zeus (zeus panhellenios)": {
+      "p": 0,
+      "o": 121,
+      "t": 91,
+      "q": 1797695255630
     },
     "tibia|elder wyrm": {
       "p": 1,
@@ -10880,6 +11893,12 @@
       "t": 92,
       "q": 1797530403707
     },
+    "toaru majutsu no index|st. germain": {
+      "p": 0,
+      "o": 29,
+      "t": 100,
+      "q": 1797695260017
+    },
     "tokyo afterschool summoners|nobuharu": {
       "p": 0,
       "o": 22,
@@ -10892,41 +11911,52 @@
       "t": 59,
       "q": 1797530537209
     },
+    "tokyo mew mew|sakura momomiya": {
+      "p": 1,
+      "o": 49,
+      "q": 1797737728962
+    },
     "tom & jerry|butch": {
       "p": 4,
-      "o": 99,
-      "t": 83,
-      "q": 1797551132047
+      "o": 97,
+      "t": 88,
+      "q": 1797695983723
     },
     "tom & jerry|jerry": {
-      "p": 12,
-      "o": 99,
-      "t": 105,
-      "q": 1797551132047
+      "p": 11,
+      "o": 97,
+      "t": 115,
+      "q": 1797695983723
     },
     "tom & jerry|quacker": {
       "p": 3,
-      "o": 99,
-      "t": 91,
-      "q": 1797551132047
+      "o": 97,
+      "t": 100,
+      "q": 1797695983723
     },
     "tom & jerry|spike": {
       "p": 4,
-      "o": 99,
-      "t": 94,
-      "q": 1797551132047
+      "o": 97,
+      "t": 103,
+      "q": 1797695983723
     },
     "tom & jerry|tom": {
-      "p": 9,
-      "o": 94,
-      "t": 118,
-      "q": 1797532231192
+      "p": 8,
+      "o": 97,
+      "t": 128,
+      "q": 1797695986211
     },
     "tom & jerry|tuffy": {
       "p": 5,
-      "o": 99,
-      "t": 82,
-      "q": 1797551132045
+      "o": 97,
+      "t": 88,
+      "q": 1797695983723
+    },
+    "tomb raider king|zeus's relic": {
+      "p": 2,
+      "o": 18,
+      "t": 44,
+      "q": 1797695255630
     },
     "top wo nerae!|kimiko higuchi": {
       "p": 0,
@@ -11696,6 +12726,11 @@
       "t": 81,
       "q": 1797530543351
     },
+    "tower of god|ha cheonhee": {
+      "p": 0,
+      "o": 79,
+      "q": 1797695850805
+    },
     "transformers|gears": {
       "p": 0,
       "o": 38,
@@ -11713,6 +12748,17 @@
       "o": 38,
       "t": 59,
       "q": 1797530543775
+    },
+    "transformers|tidal wave": {
+      "p": 0,
+      "o": 36,
+      "q": 1797739650686
+    },
+    "trials of mana|hawkeye": {
+      "p": 0,
+      "o": 16,
+      "t": 74,
+      "q": 1797655054463
     },
     "triples|nien": {
       "p": 1,
@@ -11732,6 +12778,12 @@
       "t": 102,
       "q": 1797530543814
     },
+    "tsue to tsurugi no wistoria|zeo thorzeus reinbolt": {
+      "p": 5,
+      "o": 93,
+      "t": 105,
+      "q": 1797695255630
+    },
     "twilight|demetri": {
       "p": 4,
       "o": 196,
@@ -11744,6 +12796,12 @@
       "t": 106,
       "q": 1797530543814
     },
+    "twin peaks|deputy hawk": {
+      "p": 13,
+      "o": 183,
+      "t": 104,
+      "q": 1797655054462
+    },
     "ultrakill|power": {
       "p": 5,
       "o": 67,
@@ -11754,6 +12812,12 @@
       "p": 8,
       "o": 97,
       "q": 1797654871584
+    },
+    "umamusume: pretty derby|grass wonder": {
+      "p": 6,
+      "o": 100,
+      "t": 105,
+      "q": 1797739094591
     },
     "umamusume: pretty derby|lucky lilac": {
       "p": 4,
@@ -11766,6 +12830,12 @@
       "o": 9,
       "t": 99,
       "q": 1797530543814
+    },
+    "uta no prince-sama|satsuki": {
+      "p": 3,
+      "o": 25,
+      "t": 112,
+      "q": 1797660727863
     },
     "vampire knight|kaien cross": {
       "p": 1,
@@ -11796,6 +12866,12 @@
       "o": 27,
       "t": 79,
       "q": 1797530543877
+    },
+    "vikings|emperor charles of france": {
+      "p": 0,
+      "o": 65,
+      "t": 71,
+      "q": 1797718522529
     },
     "vila sesamo|beto": {
       "p": 4,
@@ -11887,6 +12963,11 @@
       "t": 74,
       "q": 1797530544564
     },
+    "warcraft|thaddius": {
+      "p": 0,
+      "o": 78,
+      "q": 1797695977086
+    },
     "warhammer 40,000|trazyn": {
       "p": 3,
       "o": 63,
@@ -11923,6 +13004,12 @@
       "t": 89,
       "q": 1797530544564
     },
+    "witch hat atelier|lagrah": {
+      "p": 6,
+      "o": 98,
+      "t": 129,
+      "q": 1797695567297
+    },
     "witch hat atelier|utowin": {
       "p": 7,
       "o": 346,
@@ -11947,6 +13034,12 @@
       "t": 93,
       "q": 1797530403707
     },
+    "wonder woman|zeus": {
+      "p": 0,
+      "o": 106,
+      "t": 93,
+      "q": 1797695255630
+    },
     "world trigger|hiro kitazoe": {
       "p": 2,
       "o": 32,
@@ -11959,17 +13052,41 @@
       "t": 81,
       "q": 1797530544564
     },
+    "x-men|black king (sebastian shaw)": {
+      "p": 2,
+      "o": 187,
+      "t": 82,
+      "q": 1797655053891
+    },
+    "x-men|eye-boy (trevor hawkins)": {
+      "p": 0,
+      "o": 187,
+      "t": 94,
+      "q": 1797655054462
+    },
     "x-men|idiot": {
       "p": 0,
       "o": 193,
       "t": 74,
       "q": 1797530403707
     },
+    "x-men|m (monet st. croix)": {
+      "p": 2,
+      "o": 181,
+      "t": 96,
+      "q": 1797695260017
+    },
     "x-men|neiro aratabi": {
       "p": 0,
       "o": 193,
       "t": 76,
       "q": 1797530544564
+    },
+    "x-men|pyro (st. john allerdyce)": {
+      "p": 0,
+      "o": 181,
+      "t": 93,
+      "q": 1797695260017
     },
     "xenoblade chronicles 2|judicial kollin": {
       "p": 0,
@@ -11982,6 +13099,12 @@
       "o": 21,
       "t": 77,
       "q": 1797530544612
+    },
+    "xenoblade chronicles 3|u": {
+      "p": 0,
+      "o": 19,
+      "t": 97,
+      "q": 1797660785841
     },
     "xlov|haru": {
       "p": 12,
@@ -12018,6 +13141,12 @@
       "o": 63,
       "t": 84,
       "q": 1797530544899
+    },
+    "yakuza|bartender": {
+      "p": 1,
+      "o": 86,
+      "t": 84,
+      "q": 1797660768668
     },
     "yakuza|hashimoto": {
       "p": 0,
@@ -12090,6 +13219,17 @@
       "o": 181,
       "t": 134,
       "q": 1797654676831
+    },
+    "yu yu hakusho|shishiwakamaru": {
+      "p": 4,
+      "o": 96,
+      "q": 1797695845470
+    },
+    "yu-gi-oh! duel monsters|arthur hawkins": {
+      "p": 0,
+      "o": 183,
+      "t": 132,
+      "q": 1797655053891
     },
     "yu-gi-oh! gx|chaos sorcerer": {
       "p": 1,
@@ -12240,6 +13380,138 @@
       "o": 36,
       "t": 73,
       "q": 1797530545747
+    },
+    "zenless zone zero|a-cing": {
+      "p": 1,
+      "o": 184,
+      "t": 75,
+      "q": 1797656417604
+    },
+    "zenless zone zero|a-yuet": {
+      "p": 1,
+      "o": 184,
+      "t": 89,
+      "q": 1797656417604
+    },
+    "zenless zone zero|agent gulliver": {
+      "p": 2,
+      "o": 184,
+      "t": 74,
+      "q": 1797656417604
+    },
+    "zenless zone zero|alice": {
+      "p": 18,
+      "o": 184,
+      "t": 59,
+      "q": 1797656417604
+    },
+    "zenless zone zero|amillion": {
+      "p": 2,
+      "o": 184,
+      "t": 72,
+      "q": 1797656417604
+    },
+    "zenless zone zero|anby": {
+      "p": 11,
+      "o": 184,
+      "t": 62,
+      "q": 1797656417604
+    },
+    "zenless zone zero|anton": {
+      "p": 3,
+      "o": 184,
+      "t": 77,
+      "q": 1797656417604
+    },
+    "zenless zone zero|arche": {
+      "p": 2,
+      "o": 184,
+      "t": 70,
+      "q": 1797656417604
+    },
+    "zenless zone zero|archie": {
+      "p": 1,
+      "o": 184,
+      "t": 77,
+      "q": 1797656417604
+    },
+    "zenless zone zero|aria": {
+      "p": 18,
+      "o": 184,
+      "t": 73,
+      "q": 1797656417604
+    },
+    "zenless zone zero|asaba harumasa": {
+      "p": 9,
+      "o": 184,
+      "t": 71,
+      "q": 1797656417604
+    },
+    "zenless zone zero|asha": {
+      "p": 2,
+      "o": 184,
+      "t": 69,
+      "q": 1797656417604
+    },
+    "zenless zone zero|astra yao": {
+      "p": 27,
+      "o": 184,
+      "t": 87,
+      "q": 1797656417604
+    },
+    "zenless zone zero|avocaboo": {
+      "p": 3,
+      "o": 184,
+      "t": 61,
+      "q": 1797656417604
+    },
+    "zenless zone zero|banyue": {
+      "p": 11,
+      "o": 184,
+      "t": 76,
+      "q": 1797656417604
+    },
+    "zenless zone zero|belle": {
+      "p": 36,
+      "o": 184,
+      "t": 56,
+      "q": 1797656417604
+    },
+    "zenless zone zero|bellum": {
+      "p": 2,
+      "o": 184,
+      "t": 80,
+      "q": 1797656417604
+    },
+    "zenless zone zero|ben": {
+      "p": 6,
+      "o": 184,
+      "t": 60,
+      "q": 1797656417604
+    },
+    "zenless zone zero|bertha": {
+      "p": 2,
+      "o": 184,
+      "t": 82,
+      "q": 1797656417604
+    },
+    "zero no tsukaima|agnes chevalier de milan": {
+      "p": 3,
+      "o": 70,
+      "t": 103,
+      "q": 1797656417604
+    },
+    "zero no tsukaima|beatrice yvonne von guldenhorf": {
+      "p": 1,
+      "o": 70,
+      "t": 94,
+      "q": 1797656417604
+    },
+    "zetsuen no tempest|aika fuwa": {
+      "p": 6,
+      "o": 20,
+      "t": 56,
+      "q": 1797656417604
     },
     "zocx|aimi chao": {
       "p": 1,
